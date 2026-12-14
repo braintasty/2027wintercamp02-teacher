@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0F2A55">
+<title>帶隊手冊｜冬令營第二梯（僅限老師）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4EBD9;--card:#FFFBF2;--line:#EADCC2;--edge:#E2D2B4;--ink:#3B2F25;--sub:#6B5844;--navy:#1F3F75;--navy-d:#072B65;--navy-s:#E6EEF8;--navy-m:#C9D8EE;--orange:#FFE08A;--orange-d:#7A5A0C;--orange-s:#FFF3D6;--brick:#A8432F;--brick-d:#8A3524;--brick-s:#FBE7DC;--gold-s:#FFF1DA;--gold-d:#7A4A0C;--red:#A8432F}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;padding-bottom:calc(80px + env(safe-area-inset-bottom));max-width:560px;margin:0 auto}
+a{color:var(--navy);text-decoration:none}
+button,input,select,textarea{font-family:inherit;font-size:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #E2A93B;outline-offset:2px}
+.hand{font-family:'LXGW WenKai TC',serif}
+.paper{background:var(--card);border:1.5px solid var(--line);border-radius:16px;box-shadow:0 2px 0 var(--edge),0 6px 14px rgba(92,64,30,.12)}
+.pad{padding:10px 12px}
+.stack{display:flex;flex-direction:column;gap:10px}
+.row{display:flex;align-items:center;gap:8px}
+.wrap{flex-wrap:wrap}
+.grow{flex:1;min-width:0}
+.muted{color:var(--sub)}
+.s11{font-size:11px}.s12{font-size:12px}.s13{font-size:13px}.s14{font-size:14px}.s15{font-size:15px}
+.b{font-weight:700}
+.main{padding:10px 14px 24px;display:flex;flex-direction:column;gap:10px}
+/* header */
+.top{background:#0F2A55;color:#FFFBF2;padding:12px 16px 30px;position:relative;overflow:hidden}
+.top svg.wave{position:absolute;left:0;bottom:0;width:100%;height:36px}
+.top .k{font-size:12px;font-weight:700;color:var(--navy-m)}
+.top h1{font-family:'LXGW WenKai TC',serif;font-size:23px;margin:3px 0 1px;position:relative}
+.top .sub{font-size:12px;color:var(--navy-m);position:relative}
+.sos{font-size:12px;font-weight:700;background:var(--red);color:#FFFBF2;border-radius:999px;padding:5px 11px;box-shadow:0 2px 0 #8A3524;border:none}
+.sync{font-size:11px;font-weight:700;border-radius:999px;padding:3px 8px;background:rgba(255,255,255,.14);color:#FFFBF2;border:none}
+.sync i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:4px;vertical-align:1px;background:#B9A88C}
+.sync.on i{background:#7BD389}.sync.off i{background:#F2A65A}
+.priv{background:#FBE4B8;color:#7A4A0C;font-size:11px;font-weight:700;text-align:center;padding:5px 10px}
+/* chips & buttons */
+.days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.chip{min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:11px;color:var(--sub);line-height:1.2;box-shadow:0 2px 0 var(--edge)}
+.chip b{font-size:13px;color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--navy-m);box-shadow:0 2px 0 var(--navy-d)}
+.chip[aria-pressed="true"] b{color:#FFFBF2}
+.pill{min-height:38px;padding:0 12px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-size:13px;font-weight:700;color:var(--sub)}
+.pill[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#FFFBF2}
+.btn{min-height:46px;border-radius:14px;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;gap:8px;border:none;padding:0 14px;text-align:center}
+.btn-n{background:var(--navy);color:#FFFBF2;box-shadow:0 3px 0 var(--navy-d)}
+.btn-o{background:var(--card);color:var(--navy);border:1.5px solid var(--navy);box-shadow:0 3px 0 #D9C9A8}
+.btn-y{background:var(--orange);color:#3B2A00;box-shadow:0 3px 0 #E3C15E}
+.btn-s{background:var(--navy-s);color:var(--navy-d);border:1.5px solid var(--navy-m);box-shadow:0 3px 0 var(--navy-m)}
+.btn:disabled{opacity:.5}
+.tog{min-width:60px;height:38px;border-radius:10px;border:1.5px solid var(--navy);background:var(--card);color:var(--navy);font-size:12px;font-weight:700}
+.tog[aria-pressed="true"]{background:var(--navy);color:#FFFBF2}
+.tog.o{border-color:var(--orange-d);color:var(--orange-d)}
+.tog.o[aria-pressed="true"]{background:var(--orange);color:#3B2A00;border-color:var(--orange)}
+.call{width:38px;height:38px;border-radius:10px;background:var(--navy-s);color:var(--navy-d);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.tag{display:inline-block;font-size:10px;font-weight:700;border-radius:6px;padding:1px 5px;margin-left:3px;vertical-align:1px}
+.t-love{background:var(--navy-s);color:var(--navy-d)}.t-diet{background:var(--gold-s);color:var(--gold-d)}.t-warn{background:var(--brick-s);color:var(--brick-d)}.t-lv{background:#EDE4D3;color:var(--sub)}
+.todo{font-size:11px;font-weight:700;color:#7A4A0C;background:#FBE4B8;border-radius:6px;padding:1px 6px}
+.note{font-size:13px;line-height:1.5;border-radius:8px;padding:4px 8px}
+.n-diet{background:var(--gold-s);color:var(--gold-d)}.n-warn{background:var(--brick-s);color:var(--brick-d)}.n-love{background:var(--navy-s);color:var(--navy-d)}
+.kid{display:flex;align-items:center;gap:8px;padding:6px 0;border-top:1.5px dashed #E6D6B8}
+.kid:first-child{border-top:none}
+.kid .nm{flex:1;min-width:0;text-align:left;background:none;border:none;padding:2px 0;display:flex;flex-direction:column}
+.kid .nm b{font-size:14px}
+.kid .nm span{font-size:11px;color:var(--sub)}
+.stat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.stat > div,.stat > a{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:8px 10px;box-shadow:0 2px 0 var(--edge)}
+.stat .v{font-family:'LXGW WenKai TC',serif;font-size:24px;font-weight:700;color:var(--navy)}
+.stat > a{display:block;color:inherit}
+.feeRow{display:block;width:100%;text-align:left;background:none;border:none;border-top:1.5px dashed #E6D6B8;padding:9px 0;color:inherit}
+.kgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.kgrid button{min-height:46px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);font-size:15px;font-weight:700;color:var(--ink)}
+.kgrid button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#FFFBF2;box-shadow:0 2px 0 var(--navy-d)}
+.stp{min-height:36px;padding:0 11px;border-radius:999px;border:1.5px solid var(--line);background:#FBF5E8;font-size:13px;font-weight:700;color:var(--sub)}
+.stp[aria-pressed="true"]{background:var(--navy-s);border-color:var(--navy);color:var(--navy-d)}
+.pv{background:#F8F0DF;border-radius:12px;padding:8px 10px;display:flex;flex-direction:column;gap:3px}
+.lnk{background:none;border:none;padding:0;color:var(--navy);font-weight:700;font-size:inherit}
+.qpost{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.qpost button{min-height:54px;border-radius:12px;border:none;background:var(--navy);color:#FFFBF2;box-shadow:0 3px 0 var(--navy-d);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.25;padding:4px}
+.qpost button b{font-size:15px}.qpost button span{font-size:10px;opacity:.85}
+.qpost button.sg{background:var(--orange);color:#3B2A00;box-shadow:0 3px 0 #E3C15E}
+.qpost button.dl{background:#FBE7DC;color:#8A3524;box-shadow:0 3px 0 #E8C3B3}
+.gcard{border-radius:14px;border:1.5px solid var(--line);background:var(--card);padding:8px 10px;display:flex;flex-direction:column;align-items:flex-start;gap:1px;text-align:left;box-shadow:0 2px 0 var(--edge)}
+.gcard[aria-pressed="true"]{border:2px solid var(--navy);background:var(--navy-s)}
+.ck{width:34px;height:34px;flex-shrink:0;border-radius:9px;border:1.8px solid var(--navy);background:var(--card);color:#FFFBF2;font-weight:700;font-size:16px}
+.ck[aria-pressed="true"]{background:var(--navy)}
+.kid.lv{opacity:.5}
+.fl{display:grid;grid-template-columns:84px 1fr auto;gap:8px;padding:7px 8px;margin:0 -8px;border-radius:10px;border-top:1.5px dashed #EFE3CC;align-items:start}
+.lg{display:inline-block;width:10px;height:10px;border-radius:3px;border:1.5px solid;vertical-align:-1px;margin-right:3px}
+.quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.quick a{min-height:66px;border-radius:14px;background:var(--card);border:1.5px solid var(--line);box-shadow:0 2px 0 var(--edge);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:13px;font-weight:700;color:var(--ink);text-align:center;padding:4px}
+.quick a span{font-size:11px;font-weight:400;color:var(--sub)}
+.quick a.hi{border-color:var(--orange);background:#FFF6DC}
+.sec{display:flex;justify-content:space-between;align-items:baseline;margin-top:4px}
+.sec h2{font-size:15px}
+input[type=text],input[type=tel],input[type=password],textarea,select{width:100%;border:1.5px solid var(--line);border-radius:12px;background:#FFFDF8;padding:10px 12px;font-size:15px}
+textarea{min-height:70px;resize:vertical}
+label.f{font-size:12px;color:var(--sub);display:block;margin-bottom:4px}
+.tl{display:grid;grid-template-columns:52px 1fr auto;gap:8px;align-items:center;padding:7px 0;border-top:1.5px dashed #E6D6B8}
+.tl:first-child{border-top:none}
+.tl .t{font-weight:700;color:var(--navy);font-size:13px}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;height:calc(68px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:var(--card);border-top:1.5px solid var(--line);box-shadow:0 -4px 12px rgba(92,64,30,.1);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));font-size:11px;z-index:20;max-width:560px;margin:0 auto}
+nav.tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:#7A6650}
+nav.tabs a.on{color:var(--navy);font-weight:700}
+.seatgrid{display:grid;grid-template-columns:20px repeat(3,minmax(0,1fr)) 10px repeat(2,minmax(0,1fr));gap:4px;align-items:center}
+.seat{height:42px;border-radius:8px;border:1.5px solid var(--line);background:#F4EBD9;font-size:12px;font-weight:700;line-height:1.1;padding:0 2px;overflow:hidden}
+.seat.g1{background:#FBE3E8;border-color:#D9708A}.seat.g2{background:#FFF1BF;border-color:#D9A400}
+.seat.t{background:var(--navy);color:#FFFBF2;border-color:var(--navy-d)}
+.seat.on.g1{background:#F6B5C3}.seat.on.g2{background:#FFD21F}
+.seat.sel{outline:2.5px solid var(--red);outline-offset:1px}
+.seat small{display:block;font-size:9px;font-weight:400}
+.st7{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.st7 button{height:50px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;font-size:9px;padding:0}
+.st7 button b{font-size:15px}
+.st7 button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#FFFBF2}
+.kp{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:5px 10px;font-size:13px;background:var(--navy-s);border:1.5px solid transparent}
+.kp.low{border-color:var(--navy)}
+.kp.g1{background:#FBE3E8}.kp.g2{background:#FFF1BF}.kp.t{background:var(--navy);color:#FFFBF2}
+.gdot{display:inline-block;width:12px;height:12px;border-radius:50%;border:2px solid #33305A;vertical-align:-1px;margin-right:5px}
+dialog{border:none;border-radius:20px;padding:0;width:min(92vw,440px);max-height:86vh;background:var(--card);color:var(--ink);box-shadow:0 20px 50px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(15,42,85,.45)}
+.dlg{padding:16px;display:flex;flex-direction:column;gap:10px;max-height:86vh;overflow:auto}
+#toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%) translateY(20px);background:#0F2A55;color:#FFFBF2;padding:9px 16px;border-radius:999px;font-size:13px;font-weight:700;opacity:0;transition:.25s;z-index:50;pointer-events:none;max-width:90vw;text-align:center}
+#toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.empty{font-size:13px;color:var(--sub);text-align:center;padding:14px}
+@media (prefers-reduced-motion:reduce){#toast{transition:none}}
+</style>
+</head>
+<body>
+<header class="top" id="top"></header>
+<div class="priv">內含學員與家長個資，僅限帶隊老師使用，請勿轉傳、截圖外流</div>
+<main class="main" id="view"></main>
+<nav class="tabs" aria-label="主要頁面">
+  <a href="#home" data-t="home"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>總覽</a>
+  <a href="#post" data-t="post"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8"/></svg>回報</a>
+  <a href="#roll" data-t="roll"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l2 2 4-4"/><rect x="4" y="4" width="16" height="16" rx="3"/></svg>點名</a>
+  <a href="#pickup" data-t="pickup"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="3"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6"/></svg>接送</a>
+  <a href="#flow" data-t="flow"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>流程</a>
+</nav>
+<dialog id="dlg"><div class="dlg" id="dlgBody"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* 以下行程資料與 dayPlan 直接取自家長版，站點編號才會和家長端一致 */
+const MEET_PLACE = '大坪林捷運站 3 號出口手扶梯下方廣場';
+const YEAR = 2027, MONTH = 1, FIRST = 25;
+const TRA = '#4E79A7', HSR = '#A8432F', LRT = '#1F3F75', BUS = '#8A6A3F';
+const CASH = '請把現金分袋裝，門票與活動費由孩子自行付款，找零自己保管。';
+const DAYS = [
+  { d:'1/25', wk:'一', color:'#A8432F', edge:'#7A2E1F', sky:'#9CC0DE', area:'宜蘭', place:'布拉布拉部落村', short:'宜蘭部落', remind:'易暈車請先吃暈車藥', theme:'泰雅小勇士部落冒險日',
+    go:'6:50–7:00', back:'18:00–18:20', geo:[24.51,121.83], county:'宜蘭縣',
+    railTitle:'台鐵班次', railNote:'回程羅東轉運站搭客運 1917A 到台北',
+    rail:[['去程',TRA,'7:55 → 9:19','自強 410','台北 → 羅東'],['轉乘',TRA,'10:05 → 10:35','區間 4146','羅東 → 東澳'],['回程',TRA,'14:39 → 15:02','區間 4187','東澳 → 羅東']],
+    fee:450, feeItems:'導覽 + 體驗活動 + 門票', cashNote:CASH, lunch:'園區內',
+    weather:'宜蘭冬天濕冷、容易下雨，部落在山邊，風吹起來更冷。', wear:'保暖外套、輕便雨衣，多帶一雙襪子。',
+    tips:['回程搭客運約 1 小時 20 分，易暈車的孩子請先服用暈車藥。','有射箭、搗麻糬體驗，請穿方便活動的褲子。'],
+    highlight:'走進泰雅部落，讓孩子用身體去認識文化，也懂得尊重與欣賞不同的生活方式。',
+    facts:['泰雅族是臺灣分布很廣的原住民族之一，傳統上住在北部山區。','泰雅族擅長織布，布上的菱形紋路常被解釋為「祖靈的眼睛」，守護著族人。'],
+    ask:'「射箭的時候，要怎麼站才會穩？」',
+    spots:[['捷運大坪林站 3 號出口','原定 18:00–18:20'],['羅東轉運站','約 15:30，回程搭客運處'],['布拉布拉部落村','提早接回，14:00 前']] },
+  { d:'1/26', wk:'二', color:'#B8862B', edge:'#7A5A0C', sky:'#F6E2B0', area:'桃園八德', place:'八塊厝民俗藝術村', short:'八德藝術村', remind:'確認悠遊卡餘額', theme:'藝術村裡的香氣創作家',
+    go:'7:30–7:40', back:'18:20–18:30', geo:[24.93,121.29], county:'桃園市',
+    railTitle:'台鐵班次', railNote:'另搭捷運、公車',
+    rail:[['去程',TRA,'9:05 → 9:43','區間 1141','台北 → 桃園'],['回程',TRA,'16:38 → 17:18','區間 1222','桃園 → 台北']],
+    fee:350, feeItems:'導覽 + 擴香石 DIY', cashNote:CASH, lunch:'營隊統一訂餐',
+    weather:'桃園冬天偏冷，偶有短暫雨，早上集合時特別冷。', wear:'保暖外套、帶雨具。',
+    tips:['捷運、台鐵、公車轉乘多，請確認悠遊卡餘額足夠。'],
+    highlight:'從歌仔戲角色到廟宇裡的精美工藝，讓孩子看見前人的巧手與智慧，把傳統文化的美好帶回家！',
+    facts:['八德的舊地名就叫「八塊厝」，相傳早年這裡只有八戶人家。','廟宇屋頂上五顏六色的人物花鳥，很多是「剪黏」：把彩色瓷片剪成小塊，一片片黏出圖案。'],
+    ask:'「廟宇屋頂上的剪黏，是用什麼做的？」',
+    spots:[['捷運大坪林站 3 號出口','原定 18:20–18:30'],['台北車站','約 17:20，台鐵下車處'],['八塊厝民俗藝術村','提早接回，15:00 前']] },
+  { d:'1/27', wk:'三', color:'#1F3F75', edge:'#072B65', sky:'#B8D4C8', area:'新北淡水', place:'公司田溪程氏古厝', short:'淡水古厝', remind:'穿防滑鞋、帶備用襪子', theme:'溪畔走讀 × 古厝時光旅行',
+    go:'7:40–7:50', back:'17:40–17:50', geo:[25.17,121.43], county:'新北市',
+    railTitle:'淡海輕軌班次', railNote:'當天無台鐵、高鐵',
+    rail:[['去程',LRT,'9:24 → 9:40','淡海輕軌','紅樹林 → 濱海沙崙'],['回程',LRT,'16:10 → 16:30','淡海輕軌','濱海沙崙 → 紅樹林']],
+    fee:450, feeItems:'導覽 + 藍曬 DIY + 體驗活動', cashNote:CASH, lunch:'營隊統一訂餐',
+    weather:'淡水靠海，溪邊風大，體感會比台北更冷。', wear:'防風保暖外套、好走的防滑鞋。',
+    tips:['溪畔走讀，請穿好走的防滑鞋，並帶一雙備用襪子。'],
+    highlight:'一條溪，一座百年古厝，記錄著土地與人的故事。讓孩子體驗穿越時光，認識家鄉的過去！',
+    facts:['古厝牆上的小洞叫「銃孔」，是早年防禦盜匪時，從屋內向外觀察、射擊用的。','藍曬是讓陽光和藥水起化學變化，照到光的地方會變成漂亮的藍色。'],
+    ask:'「藍曬明信片上，哪裡是白色的？為什麼？」',
+    spots:[['捷運大坪林站 3 號出口','原定 17:40–17:50'],['捷運紅樹林站','約 16:30，輕軌轉乘處'],['公司田溪程氏古厝','提早接回，15:30 前']] },
+  { d:'1/28', wk:'四', color:'#4E79A7', edge:'#365A80', sky:'#C9D3EE', area:'彰化', place:'愛玩色創意館', short:'彰化創意館', remind:'易暈車請先吃暈車藥', theme:'繽紛色彩的小小設計師',
+    go:'7:30–7:40', back:'18:30–18:45', geo:[24.08,120.54], county:'彰化縣',
+    railTitle:'高鐵班次', railNote:'彰化站往返館區搭計程車',
+    rail:[['去程',HSR,'9:01 → 10:05','高鐵 1307','台北 → 彰化'],['回程',HSR,'16:24 → 17:39','高鐵 838','彰化 → 台北']],
+    fee:1250, feeItems:'導覽 + 門票 + DIY $430、高鐵 $820', cashNote:'金額較大，可在集合時先交給帶隊老師代收。', lunch:'館內飯卷',
+    weather:'中部冬天白天較暖，但早晚溫差大。', wear:'洋蔥式穿法，裡面穿薄、外面加外套。',
+    tips:['搭高鐵再轉計程車，易暈車的孩子請先服用暈車藥。','今天費用最高，請提醒孩子把錢收好。'],
+    highlight:'孩子在色彩的世界裡盡情探索，用畫筆說出自己的想法，完成一件獨一無二的創意作品！',
+    facts:['顏料的三原色是洋紅、黃、青，互相混合可以調出好多顏色。','顏料混越多會越暗，光線混越多反而越亮，這是兩種不一樣的混色。'],
+    ask:'「你最喜歡把哪兩個顏色混在一起？變成什麼顏色？」',
+    spots:[['捷運大坪林站 3 號出口','原定 18:30–18:45'],['台北車站（高鐵）','約 17:40，高鐵下車處'],['愛玩色創意館','提早接回，14:30 前']] },
+  { d:'1/29', wk:'五', color:'#B5577A', edge:'#8A3D5A', sky:'#EBC6CF', area:'台北深坑', place:'深坑老街', short:'深坑老街', remind:'易暈車請先吃暈車藥', theme:'豆腐香裡的偵探任務',
+    go:'7:20–7:30', back:'18:30–18:45', geo:[25.00,121.62], county:'新北市',
+    railTitle:'公車班次', railNote:'當天無台鐵、高鐵',
+    rail:[['去程',BUS,'7:47 → 8:26','公車 819','大坪林 → 深坑'],['回程',BUS,'17:48 → 18:22','公車 819','深坑 → 大坪林']],
+    fee:250, feeItems:'導覽 $150 + 豆腐 DIY $100', cashNote:CASH, lunch:'古早厝',
+    weather:'深坑在山邊，冬天濕冷，容易有毛毛雨。', wear:'保暖外套、帶雨具。',
+    tips:['公車 819 路程約 40 分鐘，易暈車的孩子請先服用暈車藥。','有老街點心時間，請先和孩子討論零用錢金額。'],
+    highlight:'一條老街，藏著許多等待被發現的秘密！從一塊豆腐認識在地飲食文化，在合作與挑戰中創造屬於自己的成就感！',
+    facts:['相傳深坑四面環山、地勢低，就像一個坑，所以叫做「深坑」。','做豆腐時加入鹽滷，豆漿裡的蛋白質會凝結，慢慢變成一塊塊豆腐。'],
+    ask:'「豆漿是怎麼變成豆腐的？」',
+    spots:[['捷運大坪林站 3 號出口','原定 18:30–18:45'],['深坑老街','提早接回，17:30 前'],['捷運大坪林站（民權路）','約 18:22，公車下車處']] }
+];
+function ymd(dt){ return dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0'); }
+function dayPlan(i){
+  const D = DAYS[i], legs = D.rail.filter(r => r[0] !== '回程'), bk = D.rail.find(r => r[0] === '回程');
+  const [bf, bt] = bk[4].split(' → '), [bd, ba] = bk[2].split(' → ');
+  const nodes = ['大坪林'];
+  const add = n => { if(!nodes.includes(n)) nodes.push(n); return nodes.indexOf(n); };
+  const ev = [{ n:0, name:'大坪林集合', time:D.go.split('–')[0] }];
+  legs.forEach((g, k) => {
+    const [gf, gt] = g[4].split(' → '), [gd, ga] = g[2].split(' → ');
+    if (gf !== '大坪林') ev.push({ n:add(gf), name:gf+' 搭 '+g[3], time:gd, code:g[3] });
+    else ev[0] = { n:0, name:'大坪林 搭 '+g[3], time:gd, code:g[3] };
+    ev.push({ n:add(gt), name:gt+' 到站', time:ga });
+  });
+  const P = add(D.place);
+  ev.push({ n:P, name:D.place, time:'' });
+  ev.push({ n:add(bf), name:bf+' 搭 '+bk[3], time:bd, code:bk[3] });
+  if (bt !== '大坪林') ev.push({ n:add(bt), name:bt+' 到站', time:ba });
+  ev.push({ n:0, name:'回到大坪林', time:D.back.split('–')[0] });
+  return { nodes, ev, P, i };
+}
+function stopLabel(plan, idx){
+  const D = DAYS[plan.i], e = plan.ev[idx], n = plan.nodes[e.n];
+  if (e.n === plan.P) return D.place;
+  if (n === '大坪林') return '大坪林';
+  const c = (idx <= plan.ev.findIndex(x => x.n === plan.P) ? D.rail[0] : D.rail.find(r => r[0] === '回程'))[1];
+  return n + (c === BUS ? '' : c === LRT ? '站' : '車站');
+}
+function liveText(r, plan){
+  const si = Math.min(r.stop, plan.ev.length-1), n = stopLabel(plan, si);
+  const base = { '到齊':'', '出發':'從'+n+'出發', '抵達':'抵達'+n, '用餐':'開始用餐', '返程':'開始返程', '延誤':'班次延誤', '回報':'' }[r.kind] || '';
+  const note = (r.note || '').trim();
+  const t = base && note ? base + '，' + note : (base || note || r.kind);
+  return /[。！？!?～~]$/.test(t) ? t : t + '。';
+}
+/* 學員名單（來源：日歸營名單.pdf，2026/12/6 產出）。只存在這個檔案裡，不上傳雲端。
+   g：帶隊分組（1＝粉隊 CC＋采諠、2＝黃隊 雅惠＋翊庭），q：1/29 闖關分組（1～5 組），皆取自行政系統 2026/12/14，可在 App 內調整。
+   2026/12/14 依行政系統更新：移除已取消的周詩承、高若晴；新增簡以默；鄧浩宇、鄧聿恆請假改為 1/25–1/28。gr：年級數字（0＝幼兒園大班）。
+   leave：請假的天數（0＝1/25 … 4＝1/29）。 */
+const ROSTER = [
+ {id:1, g:2, q:1, name:'范之碩', nick:'碩碩', school:'古亭國小', gr:3, parent:'陳雅甄', phone:'0939389199', diet:'', note:'高敏、情緒比較容易卡關'},
+ {id:2, g:1, q:3, name:'丁以杰', nick:'', school:'雙峰', gr:3, love:true, parent:'蕭毓璇', phone:'0928899819', diet:'', note:'ASD+ADHD'},
+ {id:3, g:1, name:'丁筠曦', nick:'', school:'雙峰', gr:1, parent:'蕭毓璇', phone:'0928899819', diet:'', note:'愛面子、不認輸、很愛一一ㄚㄚ！', leave:[4]},
+ {id:4, g:1, q:3, name:'莊織緯', nick:'', school:'武功國小', gr:6, parent:'朱君蘭', phone:'0917636246', diet:'盡量避免加工食品，不吃含有咖啡因的食物', note:'你們最懂了～'},
+ {id:5, g:1, q:4, name:'莊織予', nick:'', school:'北新國小', gr:3, love:true, parent:'朱君蘭', phone:'0917636246', diet:'盡量避免加工食品，不吃含有咖啡因的食物', note:'你們最懂的～'},
+ {id:6, g:1, q:3, name:'廖守樂', nick:'樂樂', school:'中正國小', gr:1, parent:'廖映婷', phone:'0918454097', diet:'不咖啡因、不糖果', note:'和哥哥隔離應該就會好很多喔'},
+ {id:7, g:1, q:4, name:'蔡樂曦', nick:'', school:'大豐國小', gr:6, parent:'邱羽伶', phone:'0911976680', diet:'', note:'', team:'蔡樂曦＋蔡千月'},
+ {id:8, g:2, q:2, name:'賴平諺', nick:'Yanis', school:'古亭國小', gr:3, parent:'林君怡', phone:'0920333205', diet:'', note:'活潑開朗但調皮，參加過很多梯，相信已經知道要遵守的規矩', team:'平諺媽團報'},
+ {id:9, g:2, q:2, name:'陳孜語', nick:'寶妹', school:'萬福國小', gr:3, parent:'段伊玲', phone:'0905082013', diet:'奇異果', note:'新團體一開始會害羞、觀察', team:'平諺媽團報'},
+ {id:10, g:2, q:1, name:'蔡淮羽', nick:'', school:'', gr:3, parent:'賴玉女', phone:'0935376634', diet:'不吃螃蟹', note:'較內向，要讓他發揮想像力', team:'平諺媽團報'},
+ {id:11, g:2, q:2, name:'林校永', nick:'', school:'桃子腳國小', gr:4, parent:'孫碧鴻', phone:'0963559528', diet:'', note:'比較需要花時間認識朋友', team:'平諺媽團報'},
+ {id:12, g:2, q:1, name:'蔡信建', nick:'', school:'幼兒園', gr:0, parent:'賴玉女', phone:'0935376634', diet:'不吃青菜，吃飯非常慢', note:'活潑容易脫隊', team:'平諺媽團報'},
+ {id:13, g:2, q:2, name:'卓恩摯', nick:'Andrew', school:'古亭國小', gr:null, parent:'黃蓉菁', phone:'0953892823', diet:'請盡量不買餅乾、甜食、飲料', note:'很喜歡跟著老師去探險', team:'平諺媽團報'},
+ {id:14, g:1, q:4, name:'劉宥彤', nick:'彤彤', school:'景美國小', gr:1, parent:'陳亞歆', phone:'0975636658', diet:'', note:'', team:'第一梯'},
+ {id:15, g:2, q:1, name:'陳采婕', nick:'Jayna', school:'', gr:3, parent:'張藝馨', phone:'0921158559', diet:'', note:'鼻子容易過敏噴鼻涕；老師很了解采婕'},
+ {id:16, g:2, q:1, name:'毛孜辰', nick:'', school:'中正國小', gr:3, parent:'洪欣怡', phone:'0911228114', diet:'', note:'謹慎守法', team:'平諺媽團報'},
+ {id:17, g:2, q:1, name:'毛愷晴', nick:'', school:'中正國小', gr:2, parent:'洪欣怡', phone:'0911228114', diet:'堅果類要注意，不能吃松子／青醬', note:'慢熟、害羞', team:'平諺媽團報'},
+ {id:18, g:2, q:2, name:'陳佑晞', nick:'佑佑', school:'中山小學', gr:4, parent:'黃佳維', phone:'0920662540', diet:'', note:'個性較慢熟', team:'蓁蓁團報'},
+ {id:19, g:2, q:2, name:'李懿妃', nick:'香香', school:'私立中山小學', gr:4, parent:'藍介儂', phone:'0975166798', diet:'', note:'', team:'蓁蓁團報'},
+ {id:20, g:2, q:2, name:'陳荺莃', nick:'Beta', school:'中山小學', gr:4, parent:'黃鈺雯', phone:'0916820420', diet:'', note:'比較害羞', team:'蓁蓁團報'},
+ {id:21, g:1, q:5, name:'陳夏樂', nick:'樂樂', school:'', gr:1, parent:'翁秋錦', phone:'0956065050', diet:'嚴禁咖啡因（含茶、巧克力）；盡量避免人工添加糖（蜂蜜、麥芽可）、冰品、冷性水果', note:'有氣喘，會自我控管，老師協助提醒即可（發作是早晚咳嗽，不會喘；睡前固定用藥）；已上過課', team:'樂翊誌星球'},
+ {id:22, g:2, q:2, name:'林書語', nick:'書書', school:'私立中山國小', gr:null, parent:'王宗慧', phone:'0961321239', diet:'', note:'較內向', team:'蓁蓁團報'},
+ {id:23, g:1, q:5, name:'顏圻安', nick:'Darren', school:'永建國小', gr:1, parent:'王思云', phone:'0913302373', diet:'', note:'急性子', team:'樂翊誌星球'},
+ {id:24, g:1, q:5, name:'周翊新', nick:'', school:'大班（樂樂弟弟）', gr:0, parent:'游珺涵', phone:'0988058206', diet:'螃蟹', note:'人來瘋，跟樂樂在一起時要注意會太瘋亂跑', team:'樂翊誌星球'},
+ {id:25, g:2, q:3, name:'周品然', nick:'', school:'大豐', gr:2, parent:'楊雅惠', phone:'0958565803', diet:'', note:'害羞', team:'周品然＋周品辰'},
+ {id:26, g:2, q:3, name:'周品辰', nick:'', school:'大豐', gr:1, parent:'楊雅惠', phone:'0958565803', diet:'', note:'外向、活潑', team:'周品然＋周品辰'},
+ {id:27, g:2, q:1, name:'陳妍愷', nick:'妍妍', school:'北新國小', gr:4, parent:'陳怡婷', phone:'0955121115', diet:'', note:'陌生環境較內向害羞、不敢發言，熟識後相當活潑；需要多加鼓勵引導'},
+ {id:28, g:1, q:4, name:'許容郡', nick:'郡郡', school:'景興國小', gr:1, parent:'謝佳臻', phone:'0919977908', diet:'腰果、開心果過敏', note:'愛說話、專注力短；聲音、觸碰敏感，容易放棄，喜鼓勵。對不確定的事不易嘗試，會掌控規則或用有利自己的玩法確認穩定感，易引起孩子間不開心'},
+ {id:29, g:1, q:3, name:'林展宇', nick:'', school:'', gr:1, parent:'林欣穎', phone:'0921806707', diet:'', note:'時間若有限制可以事前提醒，孩子很願意溝通', team:'林展宇＋左翊辰'},
+ {id:30, g:1, q:3, name:'劉宇閎', nick:'', school:'', gr:1, parent:'薛郁琦', phone:'0985765612', diet:'', note:''},
+ {id:31, g:1, q:3, name:'左翊辰', nick:'', school:'中正國小', gr:1, parent:'蔡欣懌', phone:'0926496446', diet:'', note:'慢熟，情緒多往心裡去；希望有被看見、被肯定的機會，需要協助引導加入團體', team:'林展宇＋左翊辰'},
+ {id:32, g:1, q:5, name:'曾韻璇', nick:'Judy', school:'永建國小', gr:1, parent:'高筠雯', phone:'0953198358', diet:'', note:'對刺激的聲光影音、情境容易害怕不適', team:'樂翊誌星球'},
+ {id:33, g:1, q:4, name:'戴晨修', nick:'米豆', school:'大豐國小幼兒園', gr:0, parent:'周軒勤', phone:'0988113480', diet:'', note:'個性謹慎，對未嘗試過的事物與人較慢熟'},
+ {id:34, g:2, q:4, name:'王宥軒', nick:'Luca', school:'龍安國小', gr:3, parent:'羅珮華', phone:'0963165007', diet:'不吃牛肉', note:'有時太過興奮會無法受控，需要離開現場冷靜一下'},
+ {id:35, g:2, q:2, name:'林暐騰', nick:'', school:'', gr:4, parent:'張曉育', phone:'0928787677', diet:'', note:'安靜內向', team:'蓁蓁團報'},
+ {id:36, g:1, q:5, name:'蔡宥湘', nick:'湘兒', school:'靜心國小', gr:1, parent:'吳靜宜', phone:'0910752856', diet:'不吃洋蔥、青蔥', note:'自理與表達都沒問題，一開始怕生，熟了以後人來瘋', team:'樂翊誌星球'},
+ {id:37, g:1, q:5, name:'蔡秉學', nick:'秉秉', school:'靜心幼兒園', gr:0, parent:'吳靜宜', phone:'0910752856', diet:'', note:'年紀較小、秩序感較差，需要大人多呼喊；平時有午睡習慣，可能較不耐走', team:'樂翊誌星球'},
+ {id:38, g:1, q:4, name:'郭雨緁', nick:'緁緁', school:'北新國小', gr:1, parent:'林居慧', phone:'0916827166', diet:'', note:'比較沒自信，遇到困難會忍耐、不太求助，失敗後容易逃避'},
+ {id:39, g:1, q:4, name:'王若珆', nick:'妞妞', school:'古亭國小', gr:1, parent:'唐潤培', phone:'0920671796', diet:'', note:'觀察型，新環境會怕生但適應快，認真願意嘗試'},
+ {id:40, g:2, q:5, name:'周宥妡', nick:'Abigail', school:'北新國小', gr:4, parent:'詹雅雯', phone:'0937846556', diet:'', note:'外向'},
+ {id:42, g:1, q:4, name:'周宜霈', nick:'霈霈', school:'景美國小', gr:1, parent:'高聖筑', phone:'0911284945', diet:'', note:'新環境難適應、怕生', leave:[0,1,2]},
+ {id:44, g:2, q:1, name:'曾苡喬', nick:'Riley', school:'', gr:4, parent:'吳斯琦', phone:'0963301021', diet:'', note:'冷熱溫差大時會過敏（自備勝克敏）；內斂沉穩、慢熱，有弟弟和好朋友就放得開', team:'曾氏姐弟'},
+ {id:45, g:2, q:1, name:'曾奕翔', nick:'Ryder', school:'', gr:2, parent:'吳斯琦', phone:'0963301021', diet:'', note:'活潑好相處，需要姊姊協助才不會忘東西；和陳采婕、陳妍愷是好朋友', team:'曾氏姐弟'},
+ {id:46, g:2, q:5, name:'鄧浩宇', nick:'浩浩', school:'中山小學', gr:4, parent:'郭宛婷', phone:'0918100611', diet:'', note:'容易緊張', leave:[0,1,2,3]},
+ {id:47, g:2, q:5, name:'鄧聿恆', nick:'恆恆', school:'中山小學', gr:1, parent:'郭宛婷', phone:'0918100611', diet:'', note:'', leave:[0,1,2,3]},
+ {id:48, g:1, q:3, name:'林敬翔', nick:'翔翔', school:'', gr:7, parent:'王詩媛 Emma', phone:'0983721722', diet:'不吃牛、不吃辣；在外避免給巧克力', note:'亞斯混合 ADHD，專注力不足；表達與組織句子較不流利，對指令認知較不足、較欠缺社交技巧，但對同儕相當友善，期待交到好朋友'},
+ {id:49, g:2, q:5, name:'簡以默', nick:'', school:'華興小學', gr:3, parent:'葉品茜', phone:'0960559327', diet:'', note:'很活潑愛說話'},
+ {id:50, name:'孟軒', nick:'', school:'', gr:2, parent:'黃美璇', phone:'0958369194', diet:'過敏：花生堅果類、螃蟹、奇異果、火龍果', note:'害羞，需要老師溫柔引導・12/14 新報名，行政系統尚未分組'}
+];
+
+
+/* ======================================================
+   基本設定
+   ====================================================== */
+const BATCH = 'w2027b2';
+const SUPA = { url:'https://crheylysleujrcrgergp.supabase.co', key:'sb_publishable_lnFX9OyaVKt9QAiJAbrDiw_E-7yoQz8' };
+const SK = 'tx_teacher_w2027b2', PINK = 'tx_teacher_pin_w2027b2';
+const GROUPS = { 1:{ name:'粉隊', sub:'CC・采諠', c:'#F6B5C3', t:['CC 老師','采諠老師'] }, 2:{ name:'黃隊', sub:'雅惠・翊庭', c:'#FFD21F', t:['雅惠老師','翊庭老師'] } };
+const gdot = g => `<i class="gdot" style="background:${GROUPS[g].c}" aria-hidden="true"></i>`;
+/* 帶隊隊形（行政系統「帶隊分組」的排列順序）：每隊排頭→學員依序→排尾 */
+const FORM = [ { g:1, lead:'CC 老師', middle:'', rear:'采諠老師', order:[33,28,24,32,37,36,21,23,42,14,38,39,31,29,3,5,30,6,7,2,4,48] }, { g:2, lead:'雅惠老師', middle:'', rear:'翊庭老師', order:[26,25,12,10,11,8,16,17,9,13,45,44,46,47,34,49,20,19,18,22,35,40,15,27,1] } ];
+const STAFF = [
+  { name:'晶晶老師', role:'總負責・後援', phone:'0928899819' },
+  { name:'蘿拉老師', role:'帶隊・交通', phone:'0917636246' },
+  { name:'CC 老師', role:'粉隊', phone:'0958565803' }, { name:'采諠老師', role:'粉隊', phone:'0955385090' },
+  { name:'雅惠老師', role:'黃隊', phone:'0917266077' }, { name:'翊庭老師', role:'黃隊', phone:'0907219629' }
+];
+const KIND_C = { '到齊':'#1F3F75', '出發':'#A8432F', '抵達':'#1F3F75', '用餐':'#7A5A0C', '返程':'#A8432F', '延誤':'#A8432F', '回報':'#6B5844' };
+const $ = s => document.querySelector(s);
+const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtPhone = p => !p ? '' : /^09\d{8}$/.test(p) ? p.replace(/^(\d{4})(\d{3})(\d{3})$/, '$1-$2-$3') : /^02\d{8}$/.test(p) ? p.replace(/^(02)(\d{4})(\d{4})$/, '$1-$2-$3') : p.replace(/^(0\d)(\d{3})(\d{4})$/, '$1-$2-$3');
+const PIN_ICON = '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>';
+const PHONE = '<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>';
+let toastT; function toast(m){ const t=$('#toast'); t.textContent=m; t.classList.add('on'); clearTimeout(toastT); toastT=setTimeout(()=>t.classList.remove('on'),1900); }
+function hm(t){ const d=new Date(t); return d.getHours()+':'+String(d.getMinutes()).padStart(2,'0'); }
+function dateOf(i){ return new Date(YEAR, MONTH-1, FIRST+i); }
+
+/* ======================================================
+   狀態：本機 ST；有 PIN 時同步到雲端（只同步打勾狀態與學員編號，不含姓名）
+   ====================================================== */
+let ST = {}; try { ST = JSON.parse(localStorage.getItem(SK) || '{}'); } catch(_) {}
+let PIN = localStorage.getItem(PINK) || '';
+let pending = {}; try { pending = JSON.parse(localStorage.getItem(SK+'_q') || '{}'); } catch(_) {}
+let syncState = 'idle';
+function saveLocal(){ try { localStorage.setItem(SK, JSON.stringify(ST)); localStorage.setItem(SK+'_q', JSON.stringify(pending)); } catch(_) {} }
+function get(k, def){ return ST[k] === undefined ? def : ST[k]; }
+function set(k, v){ /* L: 開頭只存本機 */
+  if (v === null || v === undefined || v === false || v === '') delete ST[k]; else ST[k] = v;
+  if (!k.startsWith('L:')) { pending[k] = (k in ST) ? ST[k] : null; flush(); }
+  saveLocal();
+}
+async function rpc(fn, body){
+  const r = await fetch(`${SUPA.url}/rest/v1/rpc/${fn}`, { method:'POST', headers:{ apikey:SUPA.key, 'Content-Type':'application/json' }, body:JSON.stringify(body) });
+  if (!r.ok) { let m=''; try { m=(await r.json()).message; } catch(_) {} const e = new Error(m||r.status); e.status=r.status; throw e; }
+  const t = await r.text(); return t ? JSON.parse(t) : null;
+}
+let flushing = false;
+async function flush(){
+  if (!PIN || flushing) { setSync(); return; }
+  flushing = true;
+  try {
+    let ks;
+    while ((ks = Object.keys(pending)).length) {
+      const k = ks[0], v = pending[k];
+      await rpc('camp_team_set', { p_batch:BATCH, p_pin:PIN, p_k:k, p_v: v === null ? null : v });
+      if (pending[k] === v) delete pending[k];
+    }
+    syncState = 'on';
+  } catch(e) { syncState = (e.message==='bad pin') ? 'pin' : 'off'; if (e.message==='bad pin') { PIN=''; localStorage.removeItem(PINK); } else setTimeout(flush, 15000); }
+  flushing = false; saveLocal(); setSync();
+}
+async function pull(){
+  try {
+    const r = await fetch(`${SUPA.url}/rest/v1/camp_team?batch=eq.${BATCH}&select=k,v`, { headers:{ apikey:SUPA.key }, cache:'no-store' });
+    if (!r.ok) throw 0;
+    const rows = await r.json(), remote = {};
+    rows.forEach(x => remote[x.k] = x.v);
+    Object.keys(ST).forEach(k => { if (!k.startsWith('L:') && !(k in remote) && !(k in pending)) delete ST[k]; });
+    Object.keys(remote).forEach(k => { if (!(k in pending)) ST[k] = remote[k]; });
+    saveLocal(); if (PIN && syncState !== 'off') syncState = 'on';
+    render();
+  } catch(_) { syncState = 'off'; setSync(); }
+}
+function setSync(){
+  const b = $('#syncBtn'); if (!b) return;
+  const n = Object.keys(pending).length;
+  const txt = !PIN ? '輸入 PIN 開啟同步' : !n ? (syncState==='off' ? '離線' : '已同步') : syncState==='off' ? `離線・${n} 筆待上傳` : '同步中…';
+  b.className = 'sync ' + (!PIN ? '' : syncState==='off' ? 'off' : 'on');
+  b.innerHTML = '<i></i>' + txt;
+}
+/* 即時：其他老師一按，這裡就更新 */
+let ws = null, wsHB = null, wsLast = 0;
+function connect(){
+  if (ws || !('WebSocket' in window)) return;
+  let ok = false, ref = 0;
+  ws = new WebSocket(`${SUPA.url.replace('https','wss')}/realtime/v1/websocket?apikey=${SUPA.key}&vsn=1.0.0`);
+  const me = ws;
+  me.onopen = () => {
+    wsLast = Date.now();
+    const cfg = (t) => ({ topic:'realtime:'+t, event:'phx_join', ref:String(++ref), join_ref:String(ref), payload:{ config:{ broadcast:{ self:false }, presence:{ key:'' }, postgres_changes:[{ event:'*', schema:'public', table:t, filter:'batch=eq.'+BATCH }] }, access_token:SUPA.key } });
+    me.send(JSON.stringify(cfg('camp_team'))); me.send(JSON.stringify(cfg('camp_live')));
+    setTimeout(() => { if (!ok && me.readyState===1) me.close(); }, 12000);
+    clearInterval(wsHB); wsHB = setInterval(() => { if (me.readyState!==1) return; if (Date.now()-wsLast > 70000) { me.close(); return; } me.send(JSON.stringify({ topic:'phoenix', event:'heartbeat', payload:{}, ref:String(++ref) })); }, 25000);
+  };
+  let pt = null;
+  me.onmessage = m => { wsLast = Date.now(); try { const d = JSON.parse(m.data);
+    if (d.event==='system' && d.payload && d.payload.status==='ok') ok = true;
+    if (d.event==='postgres_changes') { const tb = d.payload && d.payload.data && d.payload.data.table;
+      if (tb==='camp_live') loadFeed(); else { clearTimeout(pt); pt = setTimeout(pull, 400); } }
+  } catch(_) {} };
+  me.onclose = () => { if (ws===me) ws = null; clearInterval(wsHB); setTimeout(() => { if (document.visibilityState==='visible') connect(); }, 5000); };
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState==='visible') { pull(); flush(); loadFeed(); connect(); } });
+window.addEventListener('online', () => { flush(); pull(); });
+
+/* ======================================================
+   哪一天（網址 ?d=1~5 可指定；營隊前預設第 1 天）
+   ====================================================== */
+const now = new Date(), today0 = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+const diff0 = Math.round((today0 - dateOf(0)) / 86400000);
+const TODAY = diff0 >= 0 && diff0 <= 4 ? diff0 : -1;
+let D = (() => { const f = parseInt(new URLSearchParams(location.search).get('d'),10); if (f>=1&&f<=5) return f-1; if (TODAY>=0) return TODAY; const s = parseInt(localStorage.getItem(SK+'_day'),10); return s>=0&&s<=4 ? s : 0; })();
+function setDay(i){ D = i; localStorage.setItem(SK+'_day', i); feed = []; feedTop = -1; postStop = null; postKind = '出發'; loadFeed(); render(); }
+
+/* ======================================================
+   名單工具
+   ====================================================== */
+const K = id => ROSTER.find(k => k.id === id);
+const nm = k => k.name + (k.nick && k.nick !== k.name ? '（' + k.nick + '）' : '');
+const grTxt = k => k.gr === null || k.gr === undefined ? '' : k.gr === 0 ? '大班' : k.gr === 7 ? '國一' : '小' + '一二三四五六'[k.gr-1];
+const gDef = k => k.g || ((k.gr !== null && k.gr <= 2) ? 1 : 2); /* 預設＝行政系統帶隊分組 */
+const groupOf = k => get('g:'+k.id, gDef(k));
+const leaveOn = (k, d) => (k.leave||[]).includes(d) || !!get('lv:'+d+':'+k.id, false);
+const present = d => ROSTER.filter(k => !leaveOn(k, d));
+const absent = d => ROSTER.filter(k => leaveOn(k, d));
+const tags = k => (k.love ? '<span class="tag t-love">♥ 愛心</span>' : '') + (k.diet ? '<span class="tag t-diet">🍽</span>' : '') + (k.note ? '<span class="tag t-warn">⚠</span>' : '');
+const callBtn = (p, label) => p ? `<a class="call" href="tel:${p}" aria-label="${esc(label)}">${PHONE}</a>` : '';
+
+/* ======================================================
+   畫面
+   ====================================================== */
+let route = 'home', arg = '';
+function header(){
+  const d = DAYS[D];
+  const isToday = D === TODAY;
+  $('#top').innerHTML = `<svg class="wave" viewBox="0 0 390 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q100 4 210 18 T390 14 V36 H0Z" fill="#1F3F75"/><path d="M0 29 Q130 16 260 27 T390 25 V36 H0Z" fill="#F4EBD9"/></svg>
+  <div class="row" style="justify-content:space-between;position:relative"><span class="k">帶隊手冊・冬令營第二梯</span><span class="row" style="gap:6px"><button type="button" class="sync" id="syncBtn"></button><a class="sos" href="#sos">緊急</a></span></div>
+  <h1>Day ${D+1}・${esc(d.place)}</h1>
+  <span class="sub">${d.d}（${d.wk}）${isToday ? '・今天' : TODAY<0 ? '・營隊前預覽' : ''}・出席 ${present(D).length} 位</span>`;
+  $('#syncBtn').onclick = askPin; setSync();
+}
+function dayChips(){
+  return `<div class="days" role="group" aria-label="選擇日期">${DAYS.map((d,i)=>`<button type="button" class="chip" aria-pressed="${i===D}" data-day="${i}"><b>D${i+1}</b>${d.d}</button>`).join('')}</div>`;
+}
+function bindDays(){ document.querySelectorAll('[data-day]').forEach(b => b.onclick = () => setDay(+b.dataset.day)); }
+
+
+/* ---------- 當天流程（老師時間軸；[時間, 活動, 起點, 終點, 備註]） ---------- */
+const tmin = t => { const m = /(\d+):(\d+)/.exec(t||''); return m ? +m[1]*60 + +m[2] : null; };
+const FLOW = [
+  [ ['6:50–7:00','集合'], ['7:00–7:45','捷運','大坪林','台北車站'], ['7:55–9:19','自強 410','台北車站','羅東火車站'],
+    ['10:05–10:35','區間 4146','羅東火車站','東澳火車站','步行15分鐘至布拉布拉'], ['11:00–11:40','午餐'], ['11:40–13:40','泰雅文化體驗活動＋射箭體驗＋搗麻糬體驗'],
+    ['13:40–14:00','收拾＋上廁所＋集合'], ['14:00–14:30','步行','布拉布拉','東澳火車站'], ['14:39–15:02','區間 4187','東澳火車站','羅東火車站'],
+    ['15:10–15:20','步行','羅東火車站','羅東轉運站'], ['15:20–15:30','購買點心'], ['15:30–16:50','客運 1917A','羅東轉運站','台北轉運站'], ['16:50–17:50','捷運','台北車站','大坪林'] ],
+  [ ['7:30–7:40','集合'], ['7:40–8:40','捷運','捷運大坪林站','台北車站'], ['9:05–9:43','區間 1141','台北車站','桃園火車站','步行3分鐘'],
+    ['10:10–10:23','公車 103','桃園客運桃園總站','和平路口','步行7–12分鐘'], ['10:40–10:50','上廁所＋集合'], ['11:00–12:00','導覽'], ['12:00–13:00','午餐'],
+    ['13:00–15:00','擴香石 DIY'], ['15:00–15:30','上廁所＋收拾＋集合'], ['15:47–16:00','5010 經仁美','大湳站(G04)','桃園客運桃園總站'],
+    ['16:38–17:18','區間 1222','桃園火車站','台北車站'], ['17:30–18:20','捷運','台北車站','捷運大坪林站'] ],
+  [ ['7:40–7:50','集合'], ['8:10–9:10','捷運','大坪林','紅樹林','步行2分'], ['9:24–9:40','淡水輕軌','紅樹林一號月台','濱海沙崙一號月台'],
+    ['10:00–11:30','公司田溪生態走讀＋程氏古厝建築導覽'], ['11:30–12:30','午餐'], ['12:30–14:00','古厝藍曬明信片 DIY'], ['14:00–15:20','銃孔遊戲'],
+    ['15:20–15:30','拍大合照，集合返程'], ['15:30–16:00','上廁所＋收拾＋集合'], ['16:00–16:10','步行至輕軌站','公司田溪程氏古厝','濱海沙崙'],
+    ['16:10–16:30','淡水輕軌','濱海沙崙一號月台','紅樹林一號月台'], ['16:40–17:40','捷運','紅樹林','大坪林'] ],
+  [ ['7:30–7:40','集合'], ['7:50–8:50','捷運','大坪林','台北車站'], ['9:01–10:05','高鐵 1307','台北車站','高鐵彰化站'], ['10:20–10:50','叫車','高鐵彰化站','愛玩色創意館'],
+    ['10:50–11:00','上廁所＋集合'], ['11:00–12:00','午餐'], ['12:00–14:30','導覽＋吊飾彩繪 DIY'], ['14:30–15:00','上廁所＋集合＋收拾'],
+    ['15:00–15:30','叫車','愛玩色創意館','高鐵彰化站'], ['15:30–16:00','高鐵站超商買點心'], ['16:24–17:39','高鐵 838','高鐵彰化站','台北車站'], ['18:00–18:45','捷運','台北車站','大坪林'] ],
+  [ ['7:20–7:30','集合'], ['7:30–7:40','步行至公車站','捷運大坪林站3號出口','捷運大坪林站(民權路)'], ['7:47–8:26','公車 819','捷運大坪林站(民權路)','深坑區公所','步行3分鐘'],
+    ['9:00–10:00','鹽滷豆腐 DIY'], ['10:00–12:00','老街導覽＋我是小偵探'], ['12:15–13:15','午餐：古早厝'], ['13:15–13:30','收拾＋上廁所'],
+    ['13:30–15:30','深坑老街闖關活動'], ['15:30–16:00','購買點心'], ['16:00–17:30','點心時間＋自由時間'], ['17:30–17:40','步行至公車站','','','上車前確認何處可先上廁所'],
+    ['17:48–18:22','公車 819','深坑','捷運大坪林站(民權路)'] ]
+];
+/* 備註與備案班次 */
+const FLOW_NOTE = [
+  ['活動：泰雅文化體驗、射箭體驗、搗麻糬體驗', '回程備案：15:35–16:55 1917B 羅東轉運站→台北轉運站', '回程備案：15:50–17:10 1917B 羅東轉運站→台北轉運站', '回程備案：16:00–17:20 1917A 羅東轉運站→台北轉運站'],
+  ['園區集合位置：八塊厝民俗藝術村－燕尾門牌樓前', '去程備案：10:10–10:26 5010 經仁美 桃園總站→建國大成街口', '去程備案：10:10–10:30 5053 經九龍里 桃園總站→瑞祥社區', '去程備案：10:20–10:38 5056 經更寮腳 桃園總站→大湳站(G04)', '回程備案：15:48–16:03 5056 經更寮腳 大湳站(G04)→桃園總站', '回程備案：15:59–16:10 717 大湳站(G04)→統領百貨'],
+  ['集合地點：淡海輕軌－濱海沙崙站', '午餐要請店家不加胡椒、不加酒'],
+  ['計程車：金讚瘋多元計程車，彰化高鐵站→愛玩色', '$350 四人座／$500 六人座，可提前預約'],
+  ['鹽滷豆腐 DIY 1 小時（每位 $80）', '老街導覽＋我是小偵探 2 小時（導覽員 2 位，每位 $1800）', '去程備案：8:07–8:43 819 大坪林站(民權路)→深坑區公所', '回程備案：18:08–18:42 819 深坑→大坪林站(民權路)']
+];
+/* 午餐／叫車聯絡（店家電話，非個資） */
+const FLOW_CONTACT = [
+  null,
+  ['午餐・沐光32（外送）', '前一天務必點餐', '0900205988'],
+  ['午餐・光光飽飽（外送，園區內可借場地）', '禮拜一務必點餐・不加胡椒、不加酒', '0976627726'],
+  ['叫車・金讚瘋多元計程車', '彰化高鐵站⇄愛玩色・可提前預約・$350 四人座／$500 六人座', ['0968163147','0972844645']],
+  ['午餐・古早厝', '12:15 用餐', '0226622534', 'https://maps.app.goo.gl/HWdQTsg6wKDHG3jt6']
+];
+/* 場館電話與地圖（店家／場館公開電話） */
+const VENUE = [
+  ['布拉布拉 BULABULA', '0919182697', 'https://maps.app.goo.gl/DfHrcpBy2UeWTTny9'],
+  ['八塊厝民俗藝術村', '033632569', 'https://maps.app.goo.gl/178d7dKuUTtBze449'],
+  ['公司田溪程氏古厝', '0228056610', 'https://maps.app.goo.gl/y4qvpaRRwTQyLxoz8'],
+  ['愛玩色創意館', '048886016', 'https://maps.app.goo.gl/jGhFJLkjd65dBmtS8'],
+  ['深坑老街', '0930343653', 'https://maps.app.goo.gl/8kzFyRQ4qiZ2Mgt99']
+];
+function dayFlow(i){
+  const R = FLOW[i].map(([t, what, from, to, note]) => ({ t, what, note: [from && to ? from + ' → ' + to : (from || to || ''), note || ''].filter(Boolean).join('・') }));
+  R[0].note = MEET_PLACE;
+  R.forEach(r => { const m = (r.t || '').match(/\d+:\d+/g) || []; r.s = m[0] ? tmin(m[0]) : null; r.e = m[1] ? tmin(m[1]) : null; });
+  return R;
+}
+function flowState(i){
+  const R = dayFlow(i);
+  if (i !== TODAY) { R.forEach(r => r.st = ''); return { R, cur: -1 }; }
+  const n = new Date(), nm = n.getHours()*60 + n.getMinutes();
+  let cur = -1; R.forEach((r, k) => { if (r.s !== null && r.s <= nm) cur = k; });
+  if (cur >= 0 && R[cur].e !== null && R[cur].e < nm && R[cur+1] && R[cur+1].s === null) cur++;
+  R.forEach((r, k) => r.st = cur < 0 ? (k === 0 ? 'next' : '') : k < cur ? 'done' : k === cur ? 'now' : k === cur+1 ? 'next' : '');
+  return { R, cur };
+}
+const ST_TXT = { done:'完成', now:'進行中', next:'下一步', '':'' };
+
+/* ---------- 總覽 ---------- */
+function vHome(){
+  const d = DAYS[D], P = present(D), A = absent(D), plan = dayPlan(D);
+  const rolled = P.filter(k => get('r:'+D+':'+k.id)).length;
+  const paid = P.filter(k => get('pay:'+D+':'+k.id)).length;
+  const moved = P.filter(k => get('pk:'+D+':'+k.id, 0) > 0).length;
+  const nDiet = P.filter(k => k.diet).length, nNote = P.filter(k => k.note).length, nLove = P.filter(k => k.love).length;
+  const F = flowState(D), ci = F.cur < 0 ? 0 : F.cur, nowR = F.R[ci], nextR = F.R[ci+1];
+  const m = lastMove(), sugg = !feed.length ? '到齊' : m && m.kind==='出發' ? '抵達' : '出發';
+  const nxStop = (() => { const i = m ? Math.min(m.kind==='出發' ? m.stop+1 : m.stop, plan.ev.length-1) : 0; return stopLabel(plan, i); })();
+  const sub = { '到齊': rolled + ' / ' + P.length, '出發':'自動帶站名', '抵達':nxStop, '用餐':'午餐時間', '返程':'開始回程', '延誤':'改搭備案' };
+  const special = D===1||D===2 ? `<a href="#lunch" class="hi">🍽 午餐點餐<span>${P.filter(k=>typeof get('lu:'+D+':'+k.id)==='number').length} / ${P.length} 已點・$${lunchCalc(D).total.toLocaleString('en-US')}</span></a>`
+    : D===3 ? `<a href="#seats" class="hi">🚄 高鐵座位<span>1307 / 838</span></a>` : D===4 ? `<a href="#quest" class="hi">🔎 闖關分組<span>5 組・7 站</span></a>` : `<a href="#care">⚠ 特別照顧<span>${nNote} 位需留意</span></a>`;
+  return dayChips() + `
+  <div class="paper pad" style="display:grid;grid-template-columns:auto 1fr;column-gap:10px;row-gap:3px;font-size:12px">
+    <span class="muted">帶隊・交通</span><b>蘿拉老師</b>
+    <span class="muted">總負責・後援</span><b>晶晶老師</b>
+    <span class="muted">${gdot(1)}${GROUPS[1].name}</span><span>${GROUPS[1].t.join('、')}</span>
+    <span class="muted">${gdot(2)}${GROUPS[2].name}</span><span>${GROUPS[2].t.join('、')}</span>
+  </div>
+  <a href="#care" class="paper pad row" style="color:inherit;border-color:#F2B8A8"><span class="grow stack" style="gap:2px"><b class="s14" style="color:var(--brick-d)">今日特別照顧</b><span class="s12 muted">🍽 飲食注意 ${nDiet} 位・⚠ 需留意 ${nNote} 位・♥ 愛心票 ${nLove} 位</span></span><b class="s12" style="color:var(--navy)">查看 ›</b></a>
+  <div class="paper pad stack" style="gap:6px;border:2px solid var(--navy)">
+    <div class="row s11 b" style="justify-content:space-between"><span style="color:var(--navy)">${D===TODAY && F.cur >= 0 ? '現在' : '今天第一步'}</span><span class="muted">依今天流程自動帶出・<a href="#flow">完整流程 ›</a></span></div>
+    <div class="row" style="align-items:flex-start;gap:12px"><span class="hand b" style="font-size:20px;color:var(--navy);min-width:62px">${esc((nowR.t||'—').split('–')[0])}</span><span class="grow stack" style="gap:1px"><b class="s14">${esc(nowR.what)}</b>${nowR.note ? `<span class="s12 muted">${esc(nowR.note)}</span>` : ''}</span></div>
+    ${nextR ? `<div class="row" style="align-items:flex-start;gap:12px;border-top:1.5px dashed #E6D6B8;padding-top:6px"><span class="b s13 muted" style="min-width:62px">${esc((nextR.t||'—').split('–')[0])}</span><span class="grow stack" style="gap:1px"><b class="s13">下一步：${esc(nextR.what)}</b>${nextR.note ? `<span class="s11 muted">${esc(nextR.note)}</span>` : ''}</span></div>` : ''}
+  </div>
+  <div class="paper pad stack" style="gap:8px">
+    <div class="row" style="justify-content:space-between"><b class="s14">一鍵回報給家長</b><a class="s12 b" href="#post">加一句話 ›</a></div>
+    <div class="qpost">${POST_K.map(([k,l]) => `<button type="button" class="${k==='延誤' ? 'dl' : k===sugg ? 'sg' : ''}" data-qk="${k}"><b>${l}</b><span>${esc(sub[k])}</span></button>`).join('')}</div>
+    <span class="s11 muted">${feed[0] ? `上一則 ${hm(feed[0].created_at)}${feed[0].who ? ' ' + esc(feed[0].who) : ''}：${esc(liveText(feed[0], plan))}` : '點一下會帶到回報頁，確認後再送出。'}</span>
+  </div>
+  <div class="paper pad stack" style="gap:4px">
+    <div class="row" style="justify-content:space-between"><b class="s15">${esc(d.place)}</b><span class="s12 muted">${esc(d.area)}</span></div>
+    <span class="s13">集合 <b>${d.go}</b>・${esc(MEET_PLACE)}</span>
+    <span class="s13">接回 <b>${d.back}</b>・交通 ${d.rail.map(r=>r[3]).join(' / ')}</span>
+    <span class="s13">費用 <b>$${d.fee}</b>（${esc(d.feeItems)}）・午餐 ${esc(d.lunch)}</span>
+  </div>
+  <div class="stat">
+    <div><span class="s12 muted">今日出席</span><div class="v">${P.length}<span class="s12 muted"> / ${ROSTER.length}</span></div><span class="s11 muted">${A.length ? '請假：' + A.map(k=>k.name).join('、') : '無人請假'}</span></div>
+    <a href="#roll" class="statA"><span class="s12 muted">已點名 ›</span><div class="v">${rolled}<span class="s12 muted"> / ${P.length}</span></div><span class="s11 muted">${GROUPS[1].name} ${P.filter(k=>groupOf(k)===1&&get('r:'+D+':'+k.id)).length}/${P.filter(k=>groupOf(k)===1).length}・${GROUPS[2].name} ${P.filter(k=>groupOf(k)===2&&get('r:'+D+':'+k.id)).length}/${P.filter(k=>groupOf(k)===2).length}</span></a>
+    <a href="#money" class="statA"><span class="s12 muted">代收費用 ›</span><div class="v">$${(paid*d.fee).toLocaleString()}</div><span class="s11 muted">${paid} / ${P.length} 位・實際 ${money(feeCalc(D).at)}</span></a>
+    <a href="#pickup" class="statA"><span class="s12 muted">接送異動 ›</span><div class="v">${moved}</div><span class="s11 muted">非大坪林接回</span></a>
+  </div>
+  <div class="quick">
+    ${special}
+    <a href="#form">🚶 帶隊隊形<span>粉隊・黃隊排隊順序</span></a>
+    <a href="#list">📇 家長電話<span>全員名單</span></a>
+    <a href="#money" class="hi">💰 帳目<span>實際 ${money(feeCalc(D).at)}</span></a>
+    <a href="#sos">🚑 緊急處理<span>電話與流程</span></a>
+    <a href="#flow">🕘 時間流程<span>交通與聯絡</span></a>
+    ${D===0 ? `<a href="#post">📣 回報家長<span>加一句話</span></a>` : `<a href="#care">⚠ 特別照顧<span>${nNote} 位需留意</span></a>`}
+  </div>`;
+}
+function bindHome(){
+  document.querySelectorAll('[data-qk]').forEach(b => b.onclick = () => { postKind = b.dataset.qk; postStop = null; savedNote = ''; location.hash = 'post'; });
+}
+
+/* ---------- 回報 ---------- */
+let feed = [], postKind = '到齊', postStop = null, feedTop = -1;
+const MOVE = ['出發','抵達','用餐','返程'];
+const lastMove = () => feed.find(r => MOVE.includes(r.kind));
+async function loadFeed(){
+  try {
+    const r = await fetch(`${SUPA.url}/rest/v1/camp_live?batch=eq.${BATCH}&day=eq.${ymd(dateOf(D))}&select=id,kind,stop,note,who,created_at&order=created_at.desc&limit=40`, { headers:{ apikey:SUPA.key }, cache:'no-store' });
+    if (r.ok) { feed = await r.json(); const top = feed[0] ? feed[0].id : 0;
+      if (top !== feedTop) { feedTop = top; postStop = null; const m = lastMove(); postKind = !feed.length ? '到齊' : m && m.kind==='出發' ? '抵達' : m ? '出發' : '出發'; }
+      if (route==='post') keepNote(render); else if (route==='home') render(); }
+  } catch(_) {}
+}
+const POST_K = [['到齊','全員到齊'],['出發','出發'],['抵達','抵達'],['用餐','用餐'],['返程','返程'],['延誤','延誤']];
+function curStop(plan){ const m = lastMove(); return m ? Math.min(m.stop, plan.ev.length-1) : 0; }
+function postDraft(extra){
+  const plan = dayPlan(D), P = present(D), rolled = P.filter(k => get('r:'+D+':'+k.id)).length;
+  const moving = postKind==='出發' || postKind==='抵達';
+  const stop = moving ? postStop : curStop(plan);
+  const note = postKind==='到齊' ? `全員 ${rolled} / ${P.length} 到齊` + (extra ? '，' + extra : '') : extra;
+  return { kind:postKind, stop, note, plan, moving };
+}
+function vPost(){
+  const plan = dayPlan(D), m = lastMove();
+  if (postStop === null || postStop >= plan.ev.length) postStop = m ? Math.min(m.kind==='出發' ? m.stop+1 : m.stop, plan.ev.length-1) : 0;
+  const me = get('L:me', ''), t = hm(Date.now());
+  const pI = plan.ev.findIndex(x => x.n === plan.P), backLeg = feed.some(r => r.kind === '返程') || postStop > pI;
+  const dr = postDraft(savedNote.trim());
+  const mapTo = dr.moving ? (postKind==='出發' && plan.ev[postStop+1] ? stopLabel(plan, postStop) + ' → ' + stopLabel(plan, postStop+1) : stopLabel(plan, postStop)) : '維持目前位置';
+  return dayChips() + (D!==TODAY ? `<div class="note n-warn">注意：你選的是 ${DAYS[D].d}，不是今天。家長只會在當天看到這一天的回報。</div>` : '') + `
+  <div class="paper pad stack" style="gap:10px">
+    <div class="kgrid">${POST_K.map(([k,l]) => `<button type="button" aria-pressed="${k===postKind}" data-kind="${k}">${l}</button>`).join('')}</div>
+    ${dr.moving ? `<div class="stack" style="gap:4px"><span class="s12 muted">哪一站？（依今天路線，已預選下一站）</span>
+      <div class="row wrap" style="gap:6px">${plan.ev.map((e,i) => (i <= pI) === !backLeg || i === pI ? `<button type="button" class="stp" aria-pressed="${i===postStop}" data-stop="${i}">${esc(stopLabel(plan, i))}</button>` : '').join('')}</div></div>` : ''}
+    <span class="s11 muted" style="margin-top:-4px">${postKind==='回報' ? '目前沒選類型：只會送出你寫的內容，路線圖不動。點任一按鈕可再選回類型。' : '想自由寫一段話？再點一次已選的按鈕取消，就不帶類型。'}</span>
+    <div><label class="f" for="postNote">${postKind==='回報' ? '回報內容（必填）' : '補一句話（可不填）'}</label><textarea id="postNote" maxlength="100" rows="${postKind==='回報' ? 3 : 2}" placeholder="${postKind==='回報' ? '例：大家剛吃完點心，正在等火車，精神很好！（不要寫孩子全名）' : '例：孩子們在車上玩「猜猜下一站」（不要寫孩子全名）'}"></textarea></div>
+    <div class="pv"><span class="s11 b muted">家長會看到</span><div class="row s13" style="align-items:flex-start;gap:10px;line-height:1.5"><b style="color:var(--orange-d)">${t}</b><span id="postPrev">${esc(postKind==='回報' && !dr.note ? '（請先寫回報內容）' : liveText(dr, plan))}</span></div><span class="s11 muted">路線圖會走到：${esc(mapTo)}</span></div>
+    <button type="button" class="btn btn-y" id="postSend" style="min-height:50px;font-size:15px">送出（現在 ${t}）</button>
+    <span class="s12 muted">發布人：<button type="button" id="meBtn" class="lnk">${me ? esc(me) + ' ›' : '選擇你是哪位老師 ›'}</button>${PIN ? '' : '・第一次送出會請你輸入老師 PIN'}</span>
+  </div>
+  <div class="row" style="justify-content:space-between;align-items:baseline;padding:0 2px"><b class="s14">今天的回報</b><span class="s11 muted">老師們同步，最新在上</span></div>
+  ${feed.length ? feed.map(r => `<div class="paper pad row" style="align-items:flex-start;gap:10px;padding:9px 12px"><span class="hand b s14" style="min-width:40px;color:${KIND_C[r.kind]||'#072B65'}">${hm(r.created_at)}</span><div class="grow s13" style="line-height:1.45">${esc(liveText(r, plan))}${r.who ? `<div class="s11 muted">${esc(r.who)}</div>` : ''}</div><button type="button" class="lnk" style="color:#8A3524;font-size:12px;padding:4px" data-del="${r.id}">撤回</button></div>`).join('') : '<div class="empty">還沒有回報</div>'}`;
+}
+function pickMe(cb){
+  openDlg(`<b class="s15">你是哪位老師？</b><span class="s12 muted">只記在這支手機，家長會看到是誰發的。</span><div class="stack" style="gap:6px">${STAFF.map(x => `<button type="button" class="btn btn-o" data-me="${esc(x.name)}">${esc(x.name)}</button>`).join('')}</div>`);
+  document.querySelectorAll('[data-me]').forEach(b => b.onclick = () => { set('L:me', b.dataset.me); closeDlg(); if (cb) cb(); else keepNote(render); });
+}
+function bindPost(){
+  document.querySelectorAll('[data-kind]').forEach(b => b.onclick = () => { postKind = postKind === b.dataset.kind ? '回報' : b.dataset.kind; keepNote(() => render()); });
+  document.querySelectorAll('[data-stop]').forEach(b => b.onclick = () => { postStop = +b.dataset.stop; keepNote(() => render()); });
+  const ta = $('#postNote'); if (savedNote) ta.value = savedNote;
+  ta.oninput = () => { const dr = postDraft(ta.value.trim()); $('#postPrev').textContent = dr.kind==='回報' && !dr.note ? '（請先寫回報內容）' : liveText(dr, dr.plan); };
+  $('#meBtn').onclick = () => { savedNote = ta.value; pickMe(); };
+  const send = async () => {
+    const dr = postDraft($('#postNote').value.trim());
+    if (dr.kind === '回報' && !dr.note) { toast('沒選類型時，請先寫回報內容'); $('#postNote').focus(); return; }
+    if (!PIN && !(await askPin())) return;
+    const btn = $('#postSend'); btn.disabled = true;
+    try { await rpc('camp_live_post', { p_batch:BATCH, p_pin:PIN, p_day:ymd(dateOf(D)), p_kind:dr.kind, p_stop:dr.stop, p_note:dr.note || '', p_who:get('L:me',''), p_msg:liveText(dr, dr.plan) }); toast('已送出，家長端會立即更新'); savedNote = ''; $('#postNote').value=''; await loadFeed(); }
+    catch(e){ toast(e.message==='bad pin' ? 'PIN 不對，請重新輸入' : '送不出去，請檢查網路再試一次'); if (e.message==='bad pin') { PIN=''; localStorage.removeItem(PINK); setSync(); } btn.disabled = false; }
+  };
+  $('#postSend').onclick = () => { if (!get('L:me','')) { savedNote = $('#postNote').value; pickMe(() => { render(); send(); }); } else send(); };
+  document.querySelectorAll('[data-del]').forEach(b => b.onclick = async () => {
+    if (!confirm('撤回這則回報？家長端也會一起刪除。')) return;
+    if (!PIN && !(await askPin())) return;
+    try { await rpc('camp_live_delete', { p_batch:BATCH, p_pin:PIN, p_id:+b.dataset.del }); toast('已撤回'); loadFeed(); } catch(_) { toast('撤回失敗，請再試一次'); }
+  });
+}
+let savedNote = '';
+function keepNote(fn){ const t = $('#postNote'); if (t) savedNote = t.value; fn(); }
+
+/* ---------- 點名＋代收 ---------- */
+let rollG = 0;
+function kidRow(k, extra){
+  return `<div class="kid"><button type="button" class="nm" data-kid="${k.id}"><b>${esc(nm(k))}${tags(k)}</b><span>${esc(grTxt(k))}${k.school ? '・'+esc(k.school) : ''}${k.team ? '・'+esc(k.team) : ''}</span></button>${extra}</div>`;
+}
+function vRoll(){
+  const d = DAYS[D], P = present(D), A = absent(D);
+  if (!rollG) rollG = 1;
+  const rolledN = P.filter(k => get('r:'+D+':'+k.id)).length, paidN = P.filter(k => get('pay:'+D+':'+k.id)).length;
+  const gcard = g => { const L = P.filter(k => groupOf(k) === g), done = L.filter(k => get('r:'+D+':'+k.id)).length, all = done === L.length;
+    return `<button type="button" class="gcard" aria-pressed="${g===rollG}" data-rg="${g}"><b class="s14">${gdot(g)}${GROUPS[g].name}</b><span class="s11 muted">${GROUPS[g].t.join('、')}</span><span class="s12 b" style="color:${all ? 'var(--navy)' : 'var(--orange-d)'}">${done} / ${L.length}${all ? ' 到齊' : '・還差 ' + (L.length - done) + ' 人'}</span></button>`; };
+  const G = ROSTER.filter(k => groupOf(k) === rollG);
+  const rank = k => leaveOn(k, D) ? 2 : get('r:'+D+':'+k.id) ? 1 : 0;
+  const L = G.slice().sort((x, y) => rank(x) - rank(y));
+  const gp = G.filter(k => !leaveOn(k, D)), gPaid = gp.filter(k => get('pay:'+D+':'+k.id)).length;
+  const row = k => { const lv = leaveOn(k, D), r = !!get('r:'+D+':'+k.id), p = !!get('pay:'+D+':'+k.id);
+    return `<div class="kid${lv ? ' lv' : ''}"><button type="button" class="ck" aria-pressed="${r}" data-roll="${k.id}" aria-label="${esc(k.name)} 到" ${lv ? 'disabled' : ''}>${r ? '✓' : ''}</button><button type="button" class="nm" data-kid="${k.id}"><b>${esc(nm(k))}${lv ? '' : tags(k)}</b><span>${lv ? '今日請假' : esc(grTxt(k)) + (k.school ? '・' + esc(k.school) : '')}</span></button>${lv ? '' : callBtn(k.phone, '撥給 ' + k.name + ' 家長')}<button type="button" class="tog o" style="min-width:64px" aria-pressed="${p}" data-pay="${k.id}" ${lv ? 'disabled' : ''} aria-label="代收 ${esc(k.name)} $${d.fee}">${lv ? '—' : p ? '已收' : '$' + d.fee}</button></div>`; };
+  return dayChips() + `
+  <div class="paper pad row" style="gap:12px"><span class="stack" style="gap:0"><span class="hand b" style="font-size:34px;color:var(--navy);line-height:1.1">${rolledN} / ${P.length}</span><span class="s11 muted">全營已點名 / 今日應到</span></span><span class="s12 muted" style="line-height:1.5">♥ 愛心 ${P.filter(k=>k.love).length} 位・請假 ${A.length} 位${A.length ? '<br>' + A.map(k => esc(k.name)).join('、') : ''}</span></div>
+  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">${gcard(1)}${gcard(2)}</div>
+  <div class="paper pad">
+    <div class="row" style="justify-content:space-between;padding-bottom:4px"><b class="s14">${gdot(rollG)}${GROUPS[rollG].name}・未點到的排最上面</b><span class="s11 muted">右側＝代收</span></div>
+    ${L.map(row).join('')}
+  </div>
+  <div class="paper pad stack" style="gap:6px">
+    <div class="row s13" style="justify-content:space-between"><span>全營應收（${P.length} 人 × $${d.fee}）</span><b>${money(P.length * d.fee)}</b></div>
+    <div class="row s13" style="justify-content:space-between"><span>全營已收</span><b style="color:var(--orange-d)">${money(paidN * d.fee)}（${paidN} 人）</b></div>
+    <div class="row s13" style="justify-content:space-between"><span>本組（${GROUPS[rollG].name}）</span><span>${gPaid} / ${gp.length} 人已收</span></div>
+    <a class="s12 b" href="#money" style="align-self:flex-end">看帳目 ›</a>
+  </div>
+  <button type="button" class="btn btn-s" id="copyMissing">複製「還沒到」名單</button>
+  <span class="s11 muted">點名字可看家長電話、飲食與特殊需求，也可以調整分組或登記臨時請假。點名、代收會同步給其他老師。</span>`;
+}
+function bindRoll(){
+  document.querySelectorAll('[data-rg]').forEach(b => b.onclick = () => { rollG = +b.dataset.rg; render(); });
+  document.querySelectorAll('[data-roll]').forEach(b => b.onclick = () => { const k='r:'+D+':'+b.dataset.roll; set(k, !get(k)); render(); });
+  document.querySelectorAll('[data-pay]').forEach(b => b.onclick = () => { const k='pay:'+D+':'+b.dataset.pay; set(k, !get(k)); render(); });
+  $('#copyMissing').onclick = () => { const L = present(D).filter(k => !get('r:'+D+':'+k.id)); copy(L.length ? `${DAYS[D].d} 還沒到（${L.length}）：` + L.map(k => k.name).join('、') : '全員到齊！'); };
+}
+
+/* ---------- 接送 ---------- */
+let pkSel = 0;
+function spotsOf(d){ return DAYS[d].spots.map(s => s[0]); }
+function vPickup(){
+  const S = spotsOf(D), P = present(D), A = absent(D);
+  const at = i => P.filter(k => get('pk:'+D+':'+k.id, 0) === i);
+  const L = pkSel < S.length ? at(pkSel) : A;
+  const handed = L.filter(k => get('h:'+D+':'+k.id)).length;
+  return dayChips() + `
+  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">
+    ${S.map((s,i)=>`<button type="button" class="chip" style="min-height:58px;align-items:flex-start;padding:6px 10px;text-align:left" aria-pressed="${i===pkSel}" data-pk="${i}"><b>${esc(s)}</b>${esc(DAYS[D].spots[i][1])}・${at(i).length} 位</button>`).join('')}
+    <button type="button" class="chip" style="min-height:58px;align-items:flex-start;padding:6px 10px;text-align:left" aria-pressed="${pkSel===S.length}" data-pk="${S.length}"><b>當天請假</b>不需接送・${A.length} 位</button>
+  </div>
+  <div class="paper pad">
+    <div class="row" style="justify-content:space-between;padding-bottom:4px"><b class="s14">${esc(pkSel < S.length ? S[pkSel] : '當天請假')}</b>${pkSel < S.length ? `<span class="s12 muted">已交接 ${handed} / ${L.length}</span>` : ''}</div>
+    ${L.length ? L.map(k => { const who = get('L:who:'+D+':'+k.id, ''); return kidRow(k, pkSel < S.length ? `${callBtn(k.phone, '撥給 '+k.name+' 家長')}<button type="button" class="tog" aria-pressed="${!!get('h:'+D+':'+k.id)}" data-h="${k.id}">${get('h:'+D+':'+k.id) ? '已交接' : '交接'}</button>` : '').replace('</span></button>', (who ? '・接送：'+esc(who) : '') + '</span></button>'); }).join('') : '<div class="empty">沒有孩子在這裡接回</div>'}
+  </div>
+  <button type="button" class="btn btn-o" id="pkAdd">登記接送異動</button>
+  <span class="s11 muted">家長在群組貼了「改地點／提早接回」就在這裡登記。地點會同步給其他老師；接送人姓名只存在你這支手機。</span>`;
+}
+function bindPickup(){
+  document.querySelectorAll('[data-pk]').forEach(b => b.onclick = () => { pkSel = +b.dataset.pk; render(); });
+  document.querySelectorAll('[data-h]').forEach(b => b.onclick = () => { const k='h:'+D+':'+b.dataset.h; set(k, !get(k)); render(); });
+  $('#pkAdd').onclick = () => pickKid('登記接送異動', present(D), k => kidSheet(k.id, true));
+}
+
+/* ---------- 流程 ---------- */
+function vFlow(){
+  const d = DAYS[D], F = flowState(D), go = d.rail[0], gt = go[4].split(' → ')[1];
+  const mapU = q => /^https?:/.test(q) ? q : 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
+  const V = VENUE[D], C = [[V[0], d.feeItems.replace(/\s*\$\d+/g, '') + '・' + fmtPhone(V[1]), V[2], V[1]]];
+  const LC = FLOW_CONTACT[D]; if (LC) (Array.isArray(LC[0]) ? LC : [LC]).forEach(x => C.push([x[0], x[1] + (x[2] ? '・' + [].concat(x[2]).map(fmtPhone).join('／') : ''), x[3] || '', x[2]])); else if (!/園區|館內/.test(d.lunch)) C.push(['午餐・' + d.lunch, '電話待補', d.county + ' ' + d.lunch]);
+  const LOOK = { done:['transparent','#6B5844','.55'], now:['var(--navy-s)','#072B65','1'], next:['#FFF6DC','#7A5A0C','1'], '':['transparent','var(--ink)','1'] };
+  return dayChips() + `
+  <div class="paper pad stack" style="gap:0">
+    <div class="row" style="justify-content:space-between;padding-bottom:4px"><b class="s14">當天時間流程</b><span class="s11 muted">${F.R.length} 項</span></div>
+    ${F.R.map(r => { const L = LOOK[r.st]; return `<div class="fl" style="background:${L[0]};opacity:${L[2]}"><span class="b s12" style="color:${L[1]}">${esc(r.t || '—')}</span><span class="s13" style="line-height:1.45">${esc(r.what)}${r.note ? `<span class="s11 muted" style="display:block">${esc(r.note)}</span>` : ''}</span><span class="s11 b" style="color:${L[1]}">${ST_TXT[r.st]}</span></div>`; }).join('')}
+    ${D !== TODAY ? '<span class="s11 muted" style="padding-top:6px">營隊當天會依時間自動標示「完成／進行中／下一步」。</span>' : ''}
+  </div>
+  <div class="paper pad stack" style="gap:4px">
+    <b class="s14">備註・備案班次</b>
+    ${FLOW_NOTE[D].map(t => `<div class="s13" style="padding:5px 0;border-top:1.5px dashed #E6D6B8;line-height:1.5">${/^..備案：/.test(t) ? '<span class="tag" style="background:#FBE7DC;color:#8A3524;margin:0 6px 0 0">' + t.slice(0,4) + '</span>' + esc(t.slice(5)) : esc(t)}</div>`).join('')}
+  </div>
+  <div class="paper pad stack" style="gap:2px">
+    <b class="s14" style="padding-bottom:4px">各站聯絡人／訂位</b>
+    ${C.map(c => `<div class="row" style="padding:8px 0;border-top:1.5px dashed #E6D6B8"><span class="grow stack" style="gap:0"><b class="s13">${esc(c[0])}</b><span class="s11 muted">${esc(c[1])}</span></span>${c[3] ? [].concat(c[3]).map((p, i, a) => callBtn(p, '撥給' + c[0] + (a.length > 1 ? ' ' + fmtPhone(p) : ''))).join('') : '<span class="todo">電話待補</span>'}${c[2] ? `<a class="call" style="background:#FBF5E8;color:var(--orange-d)" href="${mapU(c[2])}" target="_blank" rel="noopener" aria-label="${esc(c[0])} 地圖">${PIN_ICON}</a>` : ''}</div>`).join('')}
+    ${STAFF.slice(0,2).map(x=>`<div class="row" style="padding:8px 0;border-top:1.5px dashed #E6D6B8"><span class="grow s13"><b>${x.name}</b>・${x.role}</span>${callBtn(x.phone,'撥給'+x.name)}</div>`).join('')}
+  </div>
+  <div class="paper pad stack" style="gap:6px">
+    <b class="s14">${esc(d.railTitle)}</b>
+    ${d.rail.map(r=>`<div class="row s13"><span class="tag" style="background:${r[1]};color:#FFFBF2;margin:0">${r[0]}</span><b>${esc(r[3])}</b><span class="grow">${esc(r[2])}</span><span class="muted s12">${esc(r[4])}</span></div>`).join('')}
+    <span class="s12 muted">${esc(d.railNote)}</span>
+  </div>
+  <div class="paper pad stack" style="gap:6px">
+    <b class="s14">現場注意事項</b>
+    ${d.tips.map(t=>`<div class="note n-warn">${esc(t)}</div>`).join('')}
+    <div class="note n-diet">天氣：${esc(d.weather)}</div>
+    <span class="s13">費用每位 <b>$${d.fee}</b>・<a href="#money">帳目 ›</a>　午餐：${esc(d.lunch)}${D===1||D===2 ? '・<a href="#lunch">點餐登記 ›</a>' : ''}</span>
+  </div>`;
+}
+
+/* ---------- 特別照顧 ---------- */
+let careF = 0;
+function vCare(){
+  const P = present(D);
+  const F = [['全部', k => k.note || k.diet || k.love], ['⚠ 需留意', k => k.note], ['🍽 飲食', k => k.diet], ['♥ 愛心票', k => k.love]];
+  const L = P.filter(F[careF][1]);
+  return dayChips() + `<div class="row wrap">${F.map((f,i)=>`<button type="button" class="pill" aria-pressed="${i===careF}" data-cf="${i}">${f[0]}（${P.filter(f[1]).length}）</button>`).join('')}</div>
+  ${L.map(k => `<div class="paper pad stack" style="gap:4px"><div class="row"><button type="button" class="grow" data-kid="${k.id}" style="text-align:left;background:none;border:none;padding:0"><b class="s15">${esc(nm(k))}</b> <span class="s11 muted">${gdot(groupOf(k))}${GROUPS[groupOf(k)].name}・${esc(grTxt(k))}</span></button>${callBtn(k.phone,'撥給 '+k.name+' 家長')}</div>
+    ${k.love ? '<div class="note n-love">♥ 愛心票</div>' : ''}${k.diet ? `<div class="note n-diet">🍽 ${esc(k.diet)}</div>` : ''}${k.note ? `<div class="note n-warn">⚠ ${esc(k.note)}</div>` : ''}</div>`).join('') || '<div class="empty">沒有符合的孩子</div>'}
+  <span class="s11 muted">只顯示 ${DAYS[D].d} 有出席的孩子。內容來自報名表，家長版看不到。</span>`;
+}
+function bindCare(){ document.querySelectorAll('[data-cf]').forEach(b => b.onclick = () => { careF = +b.dataset.cf; render(); }); }
+
+
+/* ---------- 帳目：每天各項目的報價與實際金額 ---------- */
+function feeDefault(d){
+  const t = DAYS[d].feeItems, out = []; let m; const re = /([^$]+?)\s*\$(\d+)/g;
+  while ((m = re.exec(t))) out.push({ n: m[1].replace(/^[\s、+＋,，]+/, '').trim(), q: +m[2] });
+  return out.length ? out : [{ n: t, q: DAYS[d].fee }];
+}
+const feeList = d => get('fx:'+d, feeDefault(d));
+const paidN = d => present(d).filter(k => get('pay:'+d+':'+k.id)).length;
+const money = n => (n < 0 ? '−$' : '$') + Math.abs(Math.round(n)).toLocaleString();
+function feeCalc(d){
+  const pn = paidN(d);
+  const L = feeList(d).map(x => { const c = x.c == null ? pn : x.c, a = x.a == null ? x.q : x.a; return { ...x, cn: c, an: a, qt: x.q * c, at: a * c }; });
+  const qt = L.reduce((s,x)=>s+x.qt,0), at = L.reduce((s,x)=>s+x.at,0), cash = get('fcash:'+d);
+  return { pn, L, qt, at, cash, due: pn * DAYS[d].fee };
+}
+function vMoney(){
+  const d = DAYS[D], F = feeCalc(D), dif = F.at - F.qt;
+  const all = DAYS.map((_,i) => feeCalc(i));
+  return dayChips() + `
+  <div class="stat">
+    <div><span class="s12 muted">報價合計</span><div class="v">${money(F.qt)}</div><span class="s11 muted">家長付的金額</span></div>
+    <div><span class="s12 muted">實際合計</span><div class="v" style="color:${dif ? 'var(--orange-d)' : 'var(--navy)'}">${money(F.at)}</div><span class="s11 muted">${dif ? '比報價' + (dif > 0 ? '多 ' : '少 ') + money(Math.abs(dif)) : '與報價相同'}</span></div>
+  </div>
+  <div class="paper pad stack" style="gap:0">
+    <div class="row" style="justify-content:space-between;padding-bottom:6px"><b class="s14">${d.d} 各項目</b><button type="button" class="pill" id="addFee" style="min-height:32px;font-size:12px">＋ 新增項目</button></div>
+    ${F.L.map((x,i) => `<button type="button" class="feeRow" data-fee="${i}">
+      <span class="row" style="justify-content:space-between"><b class="s14">${esc(x.n)}</b><b class="s15" style="color:${x.at !== x.qt ? 'var(--orange-d)' : 'var(--navy)'}">${money(x.at)}</b></span>
+      <span class="row s12 muted" style="justify-content:space-between"><span>報價 $${x.q} × ${x.cn} 位 = ${money(x.qt)}</span><span>${x.a != null || x.c != null ? '實際 ' + money(x.an) + ' × ' + x.cn + ' 位' : '實際：點這裡填'}</span></span>
+    </button>`).join('') || '<div class="empty">還沒有項目</div>'}
+    <div class="row" style="justify-content:space-between;border-top:1.5px dashed #E6D6B8;padding-top:8px"><span class="s13">差額（實際 − 報價）</span><b class="s15" style="color:${dif > 0 ? 'var(--red)' : dif < 0 ? 'var(--navy)' : 'var(--sub)'}">${dif > 0 ? '+' : ''}${money(dif)}</b></div>
+  </div>
+  <div class="paper pad stack" style="gap:6px">
+    <b class="s14">現金</b>
+    <div class="row s13" style="justify-content:space-between"><span>點名頁代收</span><span><b>${money(F.due)}</b>（${F.pn} 位 × $${d.fee}）</span></div>
+    <div class="row s13" style="justify-content:space-between"><span>實收現金（點鈔後填）</span><button type="button" class="tog o" id="cashBtn" style="min-width:96px">${F.cash == null ? '填金額' : money(F.cash)}</button></div>
+    ${F.cash != null ? `<div class="row s13" style="justify-content:space-between"><span>實收 − 實際合計</span><b style="color:${F.cash - F.at < 0 ? 'var(--red)' : 'var(--navy)'}">${money(F.cash - F.at)}</b></div>` : ''}
+    <button type="button" class="btn btn-s" id="copyMoney">複製今天帳目</button>
+  </div>
+  <div class="paper pad stack" style="gap:4px">
+    <b class="s14">五天總計</b>
+    ${all.map((x,i) => `<div class="row s13"><b style="width:76px">D${i+1} ${DAYS[i].d}</b><span class="grow muted">報價 ${money(x.qt)}</span><span>實際 <b>${money(x.at)}</b></span></div>`).join('')}
+    <div class="row s13" style="border-top:1.5px dashed #E6D6B8;padding-top:6px"><b style="width:76px">合計</b><span class="grow muted">報價 ${money(all.reduce((s,x)=>s+x.qt,0))}</span><span>實際 <b>${money(all.reduce((s,x)=>s+x.at,0))}</b></span></div>
+  </div>
+  <span class="s11 muted">人數預設是點名頁「代收」的人數，可以在項目裡改（例如愛心票另外開一個項目）。帳目會同步給其他老師，不含孩子名字。</span>`;
+}
+function feeDlg(i){
+  const L = feeList(D).map(x => ({...x})), isNew = i < 0, x = isNew ? { n:'', q:0, a:null, c:null } : L[i], pn = paidN(D);
+  openDlg(`<b class="s15">${isNew ? '新增項目' : '編輯項目'}</b>
+    <div><label class="f" for="fN">項目名稱</label><input type="text" id="fN" value="${esc(x.n)}" placeholder="例：高鐵、門票、計程車"></div>
+    <div class="row"><div class="grow"><label class="f" for="fQ">報價單價（家長）</label><input type="text" inputmode="numeric" id="fQ" value="${x.q || ''}" placeholder="0"></div>
+    <div class="grow"><label class="f" for="fA">實際單價</label><input type="text" inputmode="numeric" id="fA" value="${x.a == null ? '' : x.a}" placeholder="同報價"></div></div>
+    <div><label class="f" for="fC">人數</label><input type="text" inputmode="numeric" id="fC" value="${x.c == null ? '' : x.c}" placeholder="跟代收人數（${pn} 位）"></div>
+    <span class="s12 muted">實際單價、人數留空，就照報價與代收人數計算。</span>
+    <div class="row">${isNew ? '' : '<button type="button" class="btn btn-o" id="fDel" style="color:var(--red);border-color:var(--red)">刪除</button>'}<button type="button" class="btn btn-o grow" data-close>取消</button><button type="button" class="btn btn-n grow" id="fOk">儲存</button></div>`);
+  const num = (id, blank) => { const v = $(id).value.replace(/[^\d.]/g, ''); return v === '' ? blank : +v; };
+  $('#fOk').onclick = () => { const n = $('#fN').value.trim(); if (!n) { toast('請填項目名稱'); return; }
+    const y = { n, q: num('#fQ', 0), a: num('#fA', null), c: num('#fC', null) };
+    if (isNew) L.push(y); else L[i] = y; set('fx:'+D, L); closeDlg(); render(); };
+  if (!isNew) $('#fDel').onclick = () => { L.splice(i,1); set('fx:'+D, L); closeDlg(); render(); };
+}
+function bindMoney(){
+  document.querySelectorAll('[data-fee]').forEach(b => b.onclick = () => feeDlg(+b.dataset.fee));
+  $('#addFee').onclick = () => feeDlg(-1);
+  $('#cashBtn').onclick = () => {
+    const c = get('fcash:'+D);
+    openDlg(`<b class="s15">${DAYS[D].d} 實收現金</b><span class="s12 muted">把老師們收到的現金點完，填總金額。</span><input type="text" inputmode="numeric" id="cashIn" value="${c == null ? '' : c}" placeholder="例：15750"><div class="row"><button type="button" class="btn btn-o grow" id="cashClr">清除</button><button type="button" class="btn btn-n grow" id="cashOk">儲存</button></div>`);
+    $('#cashOk').onclick = () => { const v = $('#cashIn').value.replace(/[^\d]/g, ''); set('fcash:'+D, v === '' ? null : +v); closeDlg(); render(); };
+    $('#cashClr').onclick = () => { set('fcash:'+D, null); closeDlg(); render(); };
+  };
+  $('#copyMoney').onclick = () => {
+    const d = DAYS[D], F = feeCalc(D);
+    copy(`【冬令營第二梯】${d.d}（${d.wk}）${d.place} 帳目\n` + F.L.map(x => `・${x.n}：報價 $${x.q} × ${x.cn} = ${money(x.qt)}；實際 $${x.an} × ${x.cn} = ${money(x.at)}`).join('\n')
+      + `\n報價合計 ${money(F.qt)}\n實際合計 ${money(F.at)}\n差額 ${F.at - F.qt > 0 ? '+' : ''}${money(F.at - F.qt)}`
+      + `\n代收 ${F.pn} 位 × $${d.fee} = ${money(F.due)}` + (F.cash != null ? `\n實收現金 ${money(F.cash)}（扣實際合計後 ${money(F.cash - F.at)}）` : ''));
+  };
+}
+
+/* ---------- 午餐點餐（D2、D3）：菜單與價格老師可改；6 位老師各自點餐（可自填）；金額加總 ---------- */
+function menuOf(d){ return get('menu:'+d, ['A 餐','B 餐','C 餐']); }
+const mPrice = m => { const x = /\$\s*(\d+)\s*$/.exec(m); return x ? +x[1] : null; };
+const mName = m => m.replace(/\s*\$\s*\d+\s*$/, '');
+const mBtn = m => mName(m).split(/\s/)[0];
+const TL = () => STAFF.map(x => x.name);
+function lunchCalc(d){
+  const M = menuOf(d), P = present(d);
+  const kc = M.map((_,i) => P.filter(k => get('lu:'+d+':'+k.id) === i).length);
+  const tc = M.map(() => 0), cus = [];
+  TL().forEach((n, j) => { const v = get('lut:'+d+':'+j); if (typeof v === 'number' && v < M.length) tc[v]++; else if (v && typeof v === 'object') cus.push({ who:n, n:v.n, p:v.p }); });
+  const L = M.map((m,i) => ({ m, name:mName(m), p:mPrice(m), k:kc[i], t:tc[i], n:kc[i]+tc[i] }));
+  const amt = x => x.p == null ? 0 : x.p;
+  const kidAmt = L.reduce((a,x) => a + x.k*amt(x), 0);
+  const tAmt = L.reduce((a,x) => a + x.t*amt(x), 0) + cus.reduce((a,x) => a + (x.p||0), 0);
+  const noPrice = L.some(x => x.n && x.p == null) || cus.some(x => x.p == null);
+  const unsetK = P.filter(k => typeof get('lu:'+d+':'+k.id) !== 'number').length;
+  const unsetT = TL().filter((_,j) => get('lut:'+d+':'+j) == null).length;
+  return { M, P, L, cus, kidAmt, tAmt, total:kidAmt+tAmt, n:L.reduce((a,x)=>a+x.n,0)+cus.length, noPrice, unsetK, unsetT };
+}
+function vLunch(){
+  if (D!==1 && D!==2) return dayChips() + `<div class="paper pad empty">午餐點餐只有 1/26（D2）與 1/27（D3）。今天午餐：${esc(DAYS[D].lunch)}</div>`;
+  const C = lunchCalc(D), M = C.M, P = C.P;
+  const opt = (on, attr, label) => `<button type="button" class="tog o" style="min-width:48px" aria-pressed="${on}" ${attr}>${esc(label)}</button>`;
+  const sec = g => `<div class="paper pad"><b class="s14">${gdot(g)}${GROUPS[g].name}・${GROUPS[g].t.join('、')}</b>${P.filter(k=>groupOf(k)===g).map(k => `<div class="kid" style="flex-wrap:wrap"><button type="button" class="nm" data-kid="${k.id}"><b>${esc(nm(k))}${k.diet ? '<span class="tag t-diet">🍽</span>' : ''}</b>${k.diet ? `<span style="color:var(--gold-d)">${esc(k.diet)}</span>` : ''}</button><span class="row" style="gap:4px">${M.map((m,i)=>opt(get('lu:'+D+':'+k.id)===i, `data-lu="${k.id}:${i}"`, mBtn(m))).join('')}</span></div>`).join('')}</div>`;
+  const tRows = TL().map((n, j) => { const v = get('lut:'+D+':'+j), cu = v && typeof v === 'object';
+    return `<div class="kid" style="flex-wrap:wrap"><span class="nm" style="cursor:default"><b>${esc(n)}</b>${cu ? `<span style="color:var(--orange-d)">自填：${esc(v.n)}${v.p != null ? '・$'+v.p : '・價格未填'}</span>` : ''}</span><span class="row" style="gap:4px">${M.map((m,i)=>opt(v===i, `data-lut="${j}:${i}"`, mBtn(m))).join('')}${opt(cu, `data-luc="${j}"`, '自填')}</span></div>`; }).join('');
+  const money0 = v => '$' + v.toLocaleString('en-US');
+  return dayChips() + `
+  <div class="paper pad stack" style="gap:6px;border:2px solid #EBCB7E">
+    <div class="row" style="justify-content:space-between"><b class="s14">${DAYS[D].d} 菜單與統計</b><button type="button" class="pill" id="editMenu" style="min-height:32px;font-size:12px">編輯菜單・價格</button></div>
+    ${C.L.map(x => `<div class="row s13" style="border-top:1.5px dashed #E6D6B8;padding-top:5px"><span class="grow">${esc(x.name)} <span class="muted s12">${x.p != null ? '$'+x.p : '<span class="todo">價格待補</span>'}</span><span class="s11 muted" style="display:block">學員 ${x.k} + 老師 ${x.t}</span></span><b style="color:var(--orange-d)">${x.n} 份</b><b style="min-width:64px;text-align:right">${x.p != null ? money0(x.n*x.p) : '—'}</b></div>`).join('')}
+    ${C.cus.map(x => `<div class="row s13" style="border-top:1.5px dashed #E6D6B8;padding-top:5px"><span class="grow">${esc(x.n)} <span class="s11 muted">（${esc(x.who)} 自填）</span></span><b style="color:var(--orange-d)">1 份</b><b style="min-width:64px;text-align:right">${x.p != null ? money0(x.p) : '—'}</b></div>`).join('')}
+    <div style="display:grid;grid-template-columns:1fr auto;row-gap:2px;border-top:2px solid #E6D6B8;padding-top:6px;font-size:13px">
+      <span class="muted">學員 ${C.P.length - C.unsetK} 份</span><b style="text-align:right">${money0(C.kidAmt)}</b>
+      <span class="muted">老師 ${TL().length - C.unsetT} 份</span><b style="text-align:right">${money0(C.tAmt)}</b>
+      <b class="s15">午餐合計 ${C.n} 份</b><b class="s15" style="text-align:right;color:var(--orange-d)">${money0(C.total)}</b>
+    </div>
+    ${C.noPrice ? '<span class="s11" style="color:#A8432F">有餐點還沒填價格，合計不含這些。</span>' : ''}
+    <span class="s12" style="color:${C.unsetK||C.unsetT?'#A8432F':'#1F3F75'}">${C.unsetK||C.unsetT ? `還沒點：學員 ${C.unsetK} 位・老師 ${C.unsetT} 位` : '全部點好了'}</span>
+    <button type="button" class="btn btn-y" id="copyShop">複製訂單給店家</button>
+  </div>
+  <div class="paper pad"><b class="s14">老師（6 位）</b><span class="s11 muted" style="display:block">點菜單按鈕，或按「自填」寫想吃的餐點與價格。</span>${tRows}</div>
+  ${sec(1)}${sec(2)}`;
+}
+function bindLunch(){
+  if (D!==1 && D!==2) return;
+  document.querySelectorAll('[data-lu]').forEach(b => b.onclick = () => { const [id,i] = b.dataset.lu.split(':').map(Number); const k='lu:'+D+':'+id; set(k, get(k)===i ? null : i); render(); });
+  document.querySelectorAll('[data-lut]').forEach(b => b.onclick = () => { const [j,i] = b.dataset.lut.split(':').map(Number); const k='lut:'+D+':'+j; set(k, get(k)===i ? null : i); render(); });
+  document.querySelectorAll('[data-luc]').forEach(b => b.onclick = () => {
+    const j = +b.dataset.luc, k = 'lut:'+D+':'+j, v = get(k), cu = v && typeof v === 'object' ? v : { n:'', p:null };
+    openDlg(`<b class="s15">${esc(TL()[j])}・自填午餐</b><div><label class="f" for="lcN">餐點</label><input type="text" id="lcN" maxlength="30" value="${esc(cu.n)}" placeholder="例：雞腿飯不要辣"></div><div><label class="f" for="lcP">價格（可先不填）</label><input type="text" inputmode="numeric" id="lcP" value="${cu.p == null ? '' : cu.p}" placeholder="例：120"></div><div class="row"><button type="button" class="btn btn-o grow" id="lcClr">清除</button><button type="button" class="btn btn-n grow" id="lcOk">儲存</button></div>`);
+    $('#lcOk').onclick = () => { const n = $('#lcN').value.trim(), p = $('#lcP').value.replace(/[^\d]/g, ''); if (!n) { toast('請填餐點'); return; } set(k, { n, p: p === '' ? null : +p }); closeDlg(); render(); };
+    $('#lcClr').onclick = () => { set(k, null); closeDlg(); render(); };
+  });
+  $('#editMenu').onclick = () => {
+    const M = menuOf(D);
+    openDlg(`<b class="s15">編輯 ${DAYS[D].d} 菜單</b><span class="s12 muted">每行一個餐點，最多 6 個，價格寫在最後（例：A 餐 雞腿飯 $100）。第一個字當作按鈕名稱。6 位老師都能改，會同步。</span><textarea id="menuTxt" style="min-height:140px">${esc(M.join('\n'))}</textarea><span class="s11 muted">刪掉或調換順序會改變已點的選項，請在大家點餐前先定好。</span><div class="row"><button type="button" class="btn btn-o grow" data-close>取消</button><button type="button" class="btn btn-n grow" id="menuOk">儲存</button></div>`);
+    $('#menuOk').onclick = () => { const L = $('#menuTxt').value.split('\n').map(s=>s.trim()).filter(Boolean).slice(0,6); if (L.length) set('menu:'+D, L); closeDlg(); render(); };
+  };
+  $('#copyShop').onclick = () => {
+    const C = lunchCalc(D);
+    const lines = C.L.filter(x => x.n).map(x => `${x.name} × ${x.n}` + (x.p != null ? `（$${x.p}，小計 $${x.n*x.p}）` : ''));
+    C.cus.forEach(x => lines.push(`${x.n} × 1` + (x.p != null ? `（$${x.p}）` : '')));
+    const special = C.P.filter(k => k.diet && typeof get('lu:'+D+':'+k.id) === 'number').map(k => `・${mBtn(C.M[get('lu:'+D+':'+k.id)] || '')} 1 份：${k.diet}`);
+    copy(`【童心毓樂冬令營】${DAYS[D].d}（${DAYS[D].wk}）午餐訂單\n${lines.join('\n')}\n共 ${C.n} 份，合計 $${C.total}` + (C.noPrice ? '（部分價格未填）' : '') + (special.length ? `\n\n特殊需求：\n${special.join('\n')}` : '') + `\n\n謝謝您！`);
+  };
+}
+
+/* ---------- 高鐵座位（D4） ---------- */
+/* 行政系統 camp_hsr_seats 的座位；訂票後填入，空的就顯示等待訊息 */
+const HSR_SEATS = [null, null];
+const hsrWait = L => `<div class="paper pad stack" style="gap:8px"><b class="s15">🚄 座位照行政系統安排</b><span class="s13" style="line-height:1.6">高鐵還沒開放訂票。訂票後，座位會依行政系統的「高鐵座位」更新到手冊，請以更新後的版本為準。</span>${L.map(x => `<div class="row s13" style="justify-content:space-between;border-top:1.5px dashed #E6D6B8;padding-top:6px"><b>${x[0]}</b><span class="muted">${x[1]}</span></div>`).join('')}</div>`;
+let seatTrip = 0, seatSel = null, swapFrom = null, seatList = false;
+function seatGroups(O, who){
+  const C = ['A','B','C','D','E'], code = i => (Math.floor(i/5)+1) + C[i%5];
+  const sec = (title, items) => `<div class="paper pad stack" style="gap:6px"><b class="s14">${title}</b><div class="row wrap" style="gap:6px">${items.map(([i, w]) => `<button type="button" class="kp${w.k ? ' g' + groupOf(w.k) : ' t'}${get('sd:'+seatTrip+':'+O[i]) ? ' low' : ''}" data-seat="${i}"><b>${code(i)}</b> ${esc(w.label)}${w.k && w.k.love ? ' ♥' : ''}${get('sd:'+seatTrip+':'+O[i]) ? ' ✓' : ''}</button>`).join('')}</div></div>`;
+  const all = O.map((x, i) => x ? [i, who(x)] : null).filter(Boolean);
+  return sec(gdot(1) + GROUPS[1].name, all.filter(([, w]) => w.k && groupOf(w.k) === 1)) + sec(gdot(2) + GROUPS[2].name, all.filter(([, w]) => w.k && groupOf(w.k) === 2)) + sec('老師', all.filter(([, w]) => w.t));
+}
+function seatOrder(trip){
+  const P = present(3); const saved = get('so:'+trip, null);
+  const base = [];
+  FORM.forEach(f => { const L = f.order.map(id => P.find(k => k.id === id)).filter(k => k && groupOf(k) === f.g).concat(P.filter(k => groupOf(k) === f.g && !f.order.includes(k.id))); base.push('t:'+f.lead); L.forEach(k => base.push('k:'+k.id)); base.push('t:'+f.rear); });
+  base.push('t:蘿拉老師', 't:晶晶老師');
+  if (!saved) return base;
+  const keep = saved.filter(x => base.includes(x)); base.forEach(x => { if (!keep.includes(x)) keep.push(x); });
+  return keep;
+}
+function vSeats(){
+  if (D!==3) return dayChips() + `<div class="paper pad empty">高鐵只有 1/28（D4）。</div>`;
+  if (!HSR_SEATS[0] && !HSR_SEATS[1]) return dayChips() + hsrWait([['1/28 去程・高鐵 1307', '9:01 台北 → 10:05 彰化'], ['1/28 回程・高鐵 838', '16:24 彰化 → 17:39 台北'], ['同行老師', '晶晶、蘿拉、CC、采諠、翊庭、雅惠老師']]);
+  const O = seatOrder(seatTrip), COLS = ['A','B','C','D','E'];
+  const rows = Math.ceil(O.length/5);
+  const who = x => x.startsWith('t:') ? { t:true, label:x.slice(2).replace('老師',''), full:x.slice(2) } : (k => ({ k, label:k.name.slice(1), full:nm(k) }))(K(+x.slice(2)));
+  const car = get('car:'+seatTrip, '');
+  const seatedN = O.filter(x => get('sd:'+seatTrip+':'+x)).length;
+  let grid = '<div class="seatgrid s11 muted" style="text-align:center"><span></span><b>A</b><b>B</b><b>C</b><span></span><b>D</b><b>E</b></div>';
+  for (let r=0;r<rows;r++){
+    grid += `<div class="seatgrid"><span class="s11 muted" style="text-align:center">${r+1}</span>`;
+    COLS.forEach((c,ci) => { const i = r*5+ci, x = O[i]; if (ci===3) grid += '<span></span>';
+      if (!x) { grid += '<span></span>'; return; }
+      const w = who(x), on = !!get('sd:'+seatTrip+':'+x);
+      const cls = 'seat ' + (w.t ? 't' : 'g'+groupOf(w.k)) + (on ? ' on' : '') + (seatSel===i ? ' sel' : '');
+      grid += `<button type="button" class="${cls}" data-seat="${i}" aria-label="${r+1}${c} ${esc(w.full)}${on?' 已入座':''}">${esc(w.label)}<small>${w.k && w.k.love ? '♥' : ''}${on?'✓':''}</small></button>`; });
+    grid += '</div>';
+  }
+  const sx = seatSel !== null && O[seatSel] ? who(O[seatSel]) : null;
+  return dayChips() + `
+  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">
+    ${[['去程・高鐵 1307','9:01 台北 → 10:05 彰化'],['回程・高鐵 838','16:24 彰化 → 17:39 台北']].map((t,i)=>`<button type="button" class="chip" style="min-height:56px;align-items:flex-start;padding:6px 10px;text-align:left" aria-pressed="${i===seatTrip}" data-trip="${i}"><b>${t[0]}</b>${t[1]}</button>`).join('')}
+  </div>
+  <div class="paper pad row" style="justify-content:space-between"><label class="row s13" style="gap:6px">車廂<input type="text" id="carIn" value="${esc(car)}" placeholder="例：12" style="width:64px;padding:6px 8px"></label><span class="s13">已入座 <b style="color:var(--navy)">${seatedN}</b> / ${O.length}</span></div>
+  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px"><button type="button" class="pill" aria-pressed="${!seatList}" data-sv="0">座位圖</button><button type="button" class="pill" aria-pressed="${seatList}" data-sv="1">依組名單</button></div>
+  <div class="row wrap s11 muted" style="gap:10px"><span><i class="lg" style="background:#FBE3E8;border-color:#D9708A"></i>${GROUPS[1].name}</span><span><i class="lg" style="background:#FFF1BF;border-color:#D9A400"></i>${GROUPS[2].name}</span><span><i class="lg" style="background:var(--navy);border-color:var(--navy-d)"></i>老師</span><span>♥ 愛心票</span><span>✓ 已入座</span></div>
+  ${seatList ? seatGroups(O, who) : `<div class="paper pad stack" style="gap:4px">${grid}</div>`}
+  ${sx ? `<div class="paper pad row"><span class="hand b" style="font-size:22px;color:var(--navy);min-width:44px">${Math.floor(seatSel/5)+1}${COLS[seatSel%5]}</span><span class="grow stack" style="gap:2px"><b>${esc(sx.full)}</b><span class="s12 muted">${sx.k ? GROUPS[groupOf(sx.k)].name + (sx.k.note ? '・⚠ '+esc(sx.k.note.slice(0,24)) : '') : '老師'}</span></span><button type="button" class="tog" id="swapBtn" style="min-width:52px">${swapFrom===seatSel ? '取消' : '換位'}</button><button type="button" class="tog" id="sitBtn" aria-pressed="${!!get('sd:'+seatTrip+':'+O[seatSel])}">${get('sd:'+seatTrip+':'+O[seatSel]) ? '已入座' : '入座'}</button></div>` : '<span class="s12 muted">點座位看是誰；按「換位」再點另一個座位就能互換。</span>'}
+  ${swapFrom !== null ? '<div class="note n-warn">換位中：請點要交換的另一個座位</div>' : ''}
+  <div class="row"><button type="button" class="btn btn-o grow" id="seatReset">恢復預設排法</button><button type="button" class="btn btn-s grow" id="seatCopy">複製座位表</button></div>
+  <span class="s11 muted">預設照分組排：每組頭尾各一位老師。實際座位以車票號碼為準，拿到票後再用「換位」對齊。</span>`;
+}
+function bindSeats(){
+  if (D!==3 || !$('#seatCopy')) return;
+  document.querySelectorAll('[data-sv]').forEach(b => b.onclick = () => { seatList = b.dataset.sv === '1'; render(); });
+  document.querySelectorAll('[data-trip]').forEach(b => b.onclick = () => { seatTrip = +b.dataset.trip; seatSel = null; swapFrom = null; render(); });
+  $('#carIn').onchange = e => set('car:'+seatTrip, e.target.value.trim());
+  document.querySelectorAll('[data-seat]').forEach(b => b.onclick = () => {
+    const i = +b.dataset.seat;
+    if (swapFrom !== null && swapFrom !== i) { const O = seatOrder(seatTrip).slice(); [O[swapFrom], O[i]] = [O[i], O[swapFrom]]; set('so:'+seatTrip, O); swapFrom = null; seatSel = i; toast('已互換'); }
+    else seatSel = i;
+    render();
+  });
+  const sw = $('#swapBtn'); if (sw) sw.onclick = () => { swapFrom = swapFrom === seatSel ? null : seatSel; render(); };
+  const sit = $('#sitBtn'); if (sit) sit.onclick = () => { const x = seatOrder(seatTrip)[seatSel]; const k='sd:'+seatTrip+':'+x; set(k, !get(k)); render(); };
+  $('#seatReset').onclick = () => { if (confirm('恢復預設排法？目前的換位會清掉。')) { set('so:'+seatTrip, null); render(); } };
+  $('#seatCopy').onclick = () => { const O = seatOrder(seatTrip), C=['A','B','C','D','E']; copy(`1/28 高鐵 ${seatTrip ? '838 回程' : '1307 去程'}${get('car:'+seatTrip) ? '・第 '+get('car:'+seatTrip)+' 車' : ''}\n` + O.map((x,i) => `${Math.floor(i/5)+1}${C[i%5]} ${x.startsWith('t:') ? x.slice(2) : K(+x.slice(2)).name}`).join('\n')); };
+}
+
+/* ---------- 闖關分組（D5）：五組，取自行政系統「闖關分組」 ---------- */
+const QT = [['第1組','翊庭老師'],['第2組','雅惠老師'],['第3組','采諠老師'],['第4組','CC 老師'],['第5組','蘿拉老師']], QS = ['A','B','C','D','E','F','G'];
+const QA = [['A','集順廟','135'],['B','寶桂的店','114'],['C','表妹客家美食','106'],['D','郭金山','92'],['E','唯豐肉鬆','99'],['F','阿珠芋圓','134'],['G','勝川茶行','95']];
+let qSel = 0, qAns = false;
+const qOf = k => { const o = get('q:'+k.id, null); return typeof o === 'number' ? o : k.q ? k.q - 1 : -1; };
+function vQuest(){
+  if (D!==4) return dayChips() + `<div class="paper pad empty">闖關只有 1/29（D5）深坑老街。</div>`;
+  const P = present(4), done = b => QS.filter(c => get('qd:'+b+':'+c)).length;
+  const L = P.filter(k => qOf(k) === qSel), none = P.filter(k => qOf(k) < 0);
+  return dayChips() + `
+  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">${QT.map((t,b)=>`<button type="button" class="chip" style="min-height:58px;align-items:flex-start;padding:6px 10px;text-align:left" aria-pressed="${b===qSel}" data-qb="${b}"><b>${t[0]}・${t[1]}</b>${P.filter(k=>qOf(k)===b).length} 位・已解 ${done(b)}/7</button>`).join('')}</div>
+  <div class="paper pad stack" style="gap:6px"><div class="row" style="justify-content:space-between"><b class="s14">${QT[qSel][0]}・${QT[qSel][1]} 進度</b><span class="s11 muted">點站名標記已解開</span></div>
+    <div class="st7">${QS.map(c => { const on = !!get('qd:'+qSel+':'+c); return `<button type="button" aria-pressed="${on}" data-qd="${c}" aria-label="${c} 站${on?' 已解開':''}">站<b>${c}</b>${on?'✓':''}</button>`; }).join('')}</div></div>
+  <div class="paper pad stack" style="gap:6px"><b class="s14">成員（${L.length}）</b>
+    <div class="row wrap" style="gap:6px">${L.map(k => `<button type="button" class="kp g${groupOf(k)} ${k.gr!==null&&k.gr<=2?'low':''}" data-qk="${k.id}"><b>${esc(k.name)}</b><span class="s11 muted">${esc(grTxt(k))}</span>${k.note?'<span class="s11" style="color:#8A3524">⚠</span>':''}</button>`).join('') || '<span class="s12 muted">（空）</span>'}</div></div>
+  ${none.length ? `<div class="note n-warn">還沒分組：${none.map(k => `<button type="button" class="lnk" data-qk="${k.id}">${esc(k.name)}</button>`).join('、')}（點名字指定組別）</div>` : ''}
+  <div class="paper pad stack" style="gap:6px"><button type="button" class="row" id="ansBtn" aria-expanded="${qAns}" style="justify-content:space-between;background:none;border:none;min-height:40px;font-weight:700;color:var(--navy);font-size:14px;padding:0">七站答案（教師用・勿給孩子看）<span>${qAns?'收起 ▲':'展開 ▼'}</span></button>
+    ${qAns ? QA.map(a=>`<div class="tl" style="grid-template-columns:22px 1fr auto"><b style="color:var(--navy)">${a[0]}</b><span class="s13">${a[1]}</span><span class="s12 muted">低年級門牌 <b style="color:var(--ink)">${a[2]}</b></span></div>`).join('') : ''}</div>
+  <span class="s11 muted">分組取自行政系統；顏色＝帶隊分組（粉／黃），框線＝低年級（用低年級卡）。點孩子可以換組。</span>`;
+}
+function bindQuest(){
+  if (D!==4) return;
+  document.querySelectorAll('[data-qb]').forEach(b => b.onclick = () => { qSel = +b.dataset.qb; render(); });
+  document.querySelectorAll('[data-qd]').forEach(b => b.onclick = () => { const k='qd:'+qSel+':'+b.dataset.qd; set(k, !get(k)); render(); });
+  $('#ansBtn').onclick = () => { qAns = !qAns; render(); };
+  document.querySelectorAll('[data-qk]').forEach(b => b.onclick = () => {
+    const k = K(+b.dataset.qk);
+    openDlg(`<b class="s15">${esc(nm(k))} 換到哪一組？</b><div class="stack" style="gap:6px">${QT.map((t,bi)=>`<button type="button" class="btn ${bi===qOf(k)?'btn-n':'btn-o'}" data-mv="${bi}">${t[0]}・${t[1]}</button>`).join('')}</div><button type="button" class="btn btn-s" data-mv="auto">恢復行政系統分組</button><button type="button" class="btn btn-o" data-close>取消</button>`);
+    document.querySelectorAll('[data-mv]').forEach(x => x.onclick = () => { const v = x.dataset.mv === 'auto' ? null : +x.dataset.mv; set('q:'+k.id, v === null || (k.q && v === k.q - 1) ? null : v); closeDlg(); render(); });
+  });
+}
+
+/* ---------- 帶隊隊形（行政系統） ---------- */
+function vForm(){
+  const P = present(D), ok = k => !!get('r:'+D+':'+k.id), n = P.filter(ok).length;
+  const cell = k => { if (!k) return `<div style="border:1.5px dashed #E6D6B8;border-radius:12px"></div>`; const lv = leaveOn(k, D), c = ok(k);
+    return `<div class="row" style="gap:6px;border:1.5px solid var(--line);border-radius:12px;padding:6px 6px 6px 8px;background:${lv ? '#F1EBE0' : 'var(--card)'};min-width:0;${lv ? 'opacity:.6' : ''}"><button type="button" class="ck" style="flex-shrink:0" aria-pressed="${c}" data-fr="${k.id}" aria-label="${esc(k.name)} 到" ${lv ? 'disabled' : ''}>${c ? '✓' : ''}</button><button type="button" data-kid="${k.id}" style="background:none;border:none;padding:0;text-align:left;min-width:0;flex:1;display:flex;flex-direction:column;color:inherit"><b class="s13" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(k.name)}${lv ? '' : tags(k)}</b><span class="s11 muted">${lv ? '今日請假' : esc(grTxt(k))}</span></button></div>`; };
+  const rowsOf = L => { const R = []; for (let i = 0; i < L.length; i += 2) R.push([L[i], L[i+1]]); return R; };
+  const prow = (r, i) => `<div style="display:grid;grid-template-columns:22px 1fr 1fr;gap:6px;align-items:stretch"><span class="hand b s13" style="align-self:center;text-align:center;color:var(--sub)">${i+1}</span>${cell(r[0])}${cell(r[1])}</div>`;
+  const tch = (icon, pos, name, tip, bg) => `<div class="row" style="gap:10px;background:${bg};border-radius:12px;padding:8px 12px"><span class="b s14" style="min-width:58px">${icon} ${pos}</span><b class="s14 grow">${name ? esc(name) : '<span class="muted" style="font-weight:400">未指定老師</span>'}</b><span class="s11 muted">${tip}</span></div>`;
+  const line = (f, L, bg) => { const R = rowsOf(L), h = Math.ceil(R.length / 2);
+    return `${tch('🚩', '帶隊', f.lead, '帶路・看路線', bg)}
+      <div class="s11 muted" style="text-align:center">▼ 前進方向・兩人一排</div>
+      ${R.slice(0, h).map((r, i) => prow(r, i)).join('')}
+      ${f.middle ? tch('👀', '中間', f.middle, '顧中間・過馬路擋車', bg) : ''}
+      ${R.slice(h).map((r, i) => prow(r, i + h)).join('')}
+      ${tch('🛡', '壓後', f.rear, '殿後・確認沒人脫隊', bg)}`; };
+  const team = f => { const G = GROUPS[f.g], L = f.order.map(id => K(id)).filter(k => k && groupOf(k) === f.g).concat(ROSTER.filter(k => groupOf(k) === f.g && !f.order.includes(k.id))), Lp = L.filter(k => !leaveOn(k, D));
+    return `<div class="paper pad stack" style="gap:6px">
+      <div class="row" style="justify-content:space-between"><b class="s15">${gdot(f.g)}${G.name}<span class="s12 muted" style="font-weight:400">　${L.length} 人・${Math.ceil(L.length/2)} 排</span></b><span class="s12 b" style="color:var(--navy)">${Lp.filter(ok).length} / ${Lp.length}</span></div>
+      ${line(f, L, f.g === 1 ? '#FBE3E9' : '#FFF1BF')}
+    </div>`; };
+  return dayChips() + `
+  <div class="paper pad row" style="gap:12px"><span class="stack" style="gap:0"><span class="hand b" style="font-size:34px;color:var(--navy);line-height:1.1">${n} / ${P.length}</span><span class="s11 muted">依隊形點名・跟點名頁同步</span></span><span class="s12 muted" style="line-height:1.5">走路、過馬路、進出車站都照這個隊形，兩人一排。蘿拉老師總指揮、看班次，晶晶老師機動支援。</span></div>
+  ${FORM.map(team).join('')}
+  <span class="s11 muted">隊形來自行政系統「帶隊分組」的排列順序；點名字可看家長電話與特殊需求。</span>`;
+}
+function bindForm(){
+  document.querySelectorAll('[data-fr]').forEach(b => b.onclick = () => { const k='r:'+D+':'+b.dataset.fr; set(k, !get(k)); render(); });
+}
+
+/* ---------- 名單（家長電話） ---------- */
+let listQ = '';
+function vList(){
+  const q = listQ.trim();
+  const L = ROSTER.filter(k => !q || (k.name+k.nick+k.parent+k.phone+(k.team||'')).includes(q));
+  return `<input type="text" id="listQ" placeholder="搜尋孩子、家長或電話" value="${esc(q)}" aria-label="搜尋">
+  <div class="paper pad">${L.map(k => kidRow(k, `${leaveOn(k,D) ? '<span class="tag t-lv">今日請假</span>' : ''}${callBtn(k.phone, '撥給 '+k.name+' 家長')}`).replace('</span></button>', '・'+esc(k.parent)+' '+fmtPhone(k.phone)+'</span></button>')).join('') || '<div class="empty">找不到</div>'}</div>
+  <span class="s11 muted">共 ${ROSTER.length} 位。點名字看詳細資料。</span>`;
+}
+function bindList(){ const i = $('#listQ'); i.oninput = () => { listQ = i.value; const pos = i.selectionStart; render(); const j = $('#listQ'); j.focus(); j.setSelectionRange(pos,pos); }; }
+
+/* ---------- 緊急 ---------- */
+/* 各天附近急診醫院（公開總機；出發前請再確認） */
+const HOSP = [
+  [['臺北榮總蘇澳分院', '最近・蘇澳鎮蘇濱路一段301號・急診請先電話確認', '039905106', '臺北榮民總醫院蘇澳分院'],
+   ['羅東博愛醫院', '大型急診・羅東鎮南昌街83號（回程會經過羅東）', '039543131', '羅東博愛醫院']],
+  [['衛福部桃園醫院', '24 小時急診・桃園區中山路1492號', '033699721', '衛生福利部桃園醫院']],
+  [['淡水馬偕紀念醫院', '24 小時急診・淡水區民生路45號', '0228094661', '淡水馬偕紀念醫院']],
+  [['卓醫院', '24 小時急診・北斗鎮中山路一段311號', '048882995', '彰化 北斗 卓醫院']],
+  [['臺北市立萬芳醫院', '24 小時急診・文山區興隆路三段111號', '0229307930', '臺北市立萬芳醫院']]
+];
+function vSos(){
+  const tile = (big, small, tel, bg, fg, edge, todo, top) => {
+    const inner = `<span class="hand" style="font-size:${big.length > 3 ? 19 : 22}px">${big.includes('<i') ? big : esc(big)}</span><span style="font-size:11px">${esc(small)}</span>${todo ? '<span class="todo" style="margin-top:2px">電話待補</span>' : ''}`;
+    const st = `min-height:64px;border-radius:14px;background:${bg};color:${fg};display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font-weight:700;box-shadow:0 3px 0 ${edge};${top ? 'border-top:6px solid ' + top + ';' : ''}text-decoration:none;text-align:center;padding:6px 4px`;
+    return tel ? `<a href="tel:${tel}" style="${st}" aria-label="撥給${esc(big.replace(/<[^>]*>/g, ''))}">${inner}</a>` : `<div style="${st}">${inner}</div>`;
+  };
+  const S = STAFF, G = { 1:['#FFFBF2','#8A2E45','#E2D2B4'], 2:['#FFFBF2','#6B4E00','#E2D2B4'] };
+  const grp = S.slice(2).map((x, i) => { const g = i < 2 ? 1 : 2, c = G[g]; return tile(gdot(g) + x.name, GROUPS[g].name + (x.phone ? ' ' + fmtPhone(x.phone) : ''), x.phone, c[0], c[1], c[2], !x.phone, GROUPS[g].c); }).join('');
+  const steps = (title, L) => `<div class="paper pad stack" style="gap:4px"><b class="s14" style="color:#8A3524">${title}</b>${L.map((t, i) => `<div class="row s13" style="gap:8px;align-items:flex-start;line-height:1.5"><b style="color:#7A5A0C">${i+1}.</b><span class="grow">${t}</span></div>`).join('')}</div>`;
+  const line = 'border-top:1.5px dashed #E6D6B8;padding-top:6px';
+  return `<span class="s12 muted" style="padding:0 2px">先確保孩子安全，再通知家長與另一位老師</span>
+  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">
+    ${tile('119', '受傷・急病', '119', '#A8432F', '#FFFBF2', '#7A2E1F')}
+    ${tile('110', '走失・安全', '110', '#1F3F75', '#FFFBF2', '#072B65')}
+    ${tile(S[0].name, S[0].role + ' ' + fmtPhone(S[0].phone), S[0].phone, '#FFFBF2', '#072B65', '#E2D2B4')}
+    ${tile(S[1].name, S[1].role + ' ' + fmtPhone(S[1].phone), S[1].phone, '#FFFBF2', '#072B65', '#E2D2B4')}
+  </div>
+  <div class="paper pad stack" style="gap:8px">
+    <div class="row" style="justify-content:space-between;align-items:baseline"><b class="s14">各組老師</b><span class="s11 muted">${gdot(1)}${GROUPS[1].name}　${gdot(2)}${GROUPS[2].name}</span></div>
+    <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">${grp}</div>
+  </div>
+  ${steps('孩子受傷或身體不適', ['該組一位老師陪孩子，另一位帶其他孩子到安全處，並通知蘿拉老師。', '先看<a href="#care">「特別照顧」</a>有沒有過敏、氣喘或用藥紀錄。嚴重就打 119；輕傷用急救包處理。', '打電話給家長說明狀況與處理方式。'])}
+  ${steps('孩子走散', ['立刻清點人數，確認最後看到的時間、地點、衣著。', '一位老師原地帶隊，另一位沿路尋找並請站務／店家協助。', '10 分鐘找不到就打 110 並通知家長。'])}
+  ${steps('班次延誤或停駛', ['看<a href="#flow">「流程」</a>頁的備案班次。', '在<a href="#post">「回報」</a>按「延誤」，家長會看到新的接回時間。', '由蘿拉老師決定改搭的班次，晶晶老師在後方協助聯絡。'])}
+  <div class="paper pad stack" style="gap:6px">
+    <b class="s14">今天附近的急診醫院（${esc(DAYS[D].place)}）</b>
+    ${HOSP[D].map((h, i) => `<div class="row s13" style="${i ? line : ''}"><span class="grow stack" style="gap:0"><b>${esc(h[0])}</b><span class="s11 muted">${esc(h[1])}・${fmtPhone(h[2])}</span></span>${callBtn(h[2], '撥給' + h[0])}<a class="call" style="background:#FBF5E8;color:var(--orange-d)" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h[3])}" target="_blank" rel="noopener" aria-label="${esc(h[0])} 地圖">${PIN_ICON}</a></div>`).join('')}
+    <a href="#roll" class="s13 b" style="${line}">查學員家長電話 ›</a>
+  </div>`;
+}
+
+/* ---------- 孩子詳細資料 ---------- */
+function kidSheet(id, pickupMode){
+  const k = K(id), g = groupOf(k), S = spotsOf(D), sp = get('pk:'+D+':'+k.id, 0), lv = !!get('lv:'+D+':'+k.id), lvFixed = (k.leave||[]).includes(D);
+  openDlg(`<div class="row"><b class="s15 grow">${esc(nm(k))}</b><button type="button" class="tog" data-close style="min-width:44px">關閉</button></div>
+    <span class="s13 muted">${esc(grTxt(k))}${k.school ? '・'+esc(k.school) : ''}${k.team ? '・'+esc(k.team) : ''}</span>
+    <a class="btn btn-s" href="tel:${k.phone}">${PHONE}${esc(k.parent)}・${fmtPhone(k.phone)}</a>
+    ${k.love ? '<div class="note n-love">♥ 愛心票</div>' : ''}${k.diet ? `<div class="note n-diet">🍽 ${esc(k.diet)}</div>` : ''}${k.note ? `<div class="note n-warn">⚠ ${esc(k.note)}</div>` : ''}
+    ${k.leave ? `<span class="s12 muted">報名時請假：${k.leave.map(i=>DAYS[i].d).join('、')}</span>` : ''}
+    <div><label class="f">${DAYS[D].d} 接回地點</label><select id="ksSpot">${S.map((s,i)=>`<option value="${i}" ${i===sp?'selected':''}>${esc(s)}（${esc(DAYS[D].spots[i][1])}）</option>`).join('')}</select></div>
+    <div><label class="f">接送人（只存在這支手機）</label><input type="text" id="ksWho" value="${esc(get('L:who:'+D+':'+k.id,''))}" placeholder="例：阿姨・15:00 到"></div>
+    <div><label class="f">分組</label><div class="row">${[1,2].map(x=>`<button type="button" class="pill grow" aria-pressed="${x===g}" data-ksg="${x}">${gdot(x)}${GROUPS[x].name}・${GROUPS[x].sub}</button>`).join('')}</div></div>
+    ${lvFixed ? '' : `<button type="button" class="btn ${lv ? 'btn-y' : 'btn-o'}" id="ksLeave">${lv ? '取消今天請假' : '登記今天臨時請假'}</button>`}
+    <button type="button" class="btn btn-n" id="ksOk">${pickupMode ? '儲存異動' : '儲存'}</button>`);
+  document.querySelectorAll('[data-ksg]').forEach(b => b.onclick = () => { const x=+b.dataset.ksg; set('g:'+k.id, x === gDef(k) ? null : x); kidSheet(id, pickupMode); render(); });
+  const lb = $('#ksLeave'); if (lb) lb.onclick = () => { set('lv:'+D+':'+k.id, !lv); closeDlg(); render(); toast(lv ? '已取消請假' : '已登記請假'); };
+  $('#ksOk').onclick = () => { const s = +$('#ksSpot').value; set('pk:'+D+':'+k.id, s || null); set('L:who:'+D+':'+k.id, $('#ksWho').value.trim()); closeDlg(); render(); toast('已儲存'); };
+}
+function pickKid(title, L, cb){
+  openDlg(`<div class="row"><b class="s15 grow">${title}</b><button type="button" class="tog" data-close style="min-width:44px">關閉</button></div><input type="text" id="pkQ" placeholder="搜尋名字" aria-label="搜尋名字"><div id="pkL" class="stack" style="gap:4px"></div>`);
+  const draw = q => { $('#pkL').innerHTML = L.filter(k => !q || (k.name+k.nick).includes(q)).map(k => `<button type="button" class="pill" style="border-radius:12px;text-align:left" data-pick="${k.id}">${esc(nm(k))}</button>`).join(''); document.querySelectorAll('[data-pick]').forEach(b => b.onclick = () => cb(K(+b.dataset.pick))); };
+  draw(''); $('#pkQ').oninput = e => draw(e.target.value.trim());
+}
+
+/* ---------- 共用 ---------- */
+function openDlg(html){ const d = $('#dlg'); $('#dlgBody').innerHTML = html; if (!d.open) d.showModal(); document.querySelectorAll('#dlgBody [data-close]').forEach(b => b.onclick = closeDlg); }
+function closeDlg(){ const d = $('#dlg'); if (d.open) d.close(); }
+$('#dlg').addEventListener('click', e => { if (e.target.id === 'dlg') closeDlg(); });
+function copy(t){ (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('已複製'), () => { openDlg(`<b>請長按全選複製</b><textarea style="min-height:200px">${esc(t)}</textarea><button type="button" class="btn btn-o" data-close>關閉</button>`); }); }
+function askPin(){
+  return new Promise(res => {
+    openDlg(`<b class="s15">輸入老師 PIN</b><span class="s13 muted">PIN 在晶晶老師給的「老師回報PIN」檔案裡。輸入一次，這支手機就會記住；之後點名、代收、接送會和其他老師同步，也能回報給家長。</span><input type="password" inputmode="numeric" id="pinIn" autocomplete="off" placeholder="8 位數字" aria-label="老師 PIN"><div class="row"><button type="button" class="btn btn-o grow" data-close>取消</button><button type="button" class="btn btn-n grow" id="pinOk">確認</button></div>${PIN ? '<button type="button" class="btn btn-s" id="pinOut">這支手機登出</button>' : ''}`);
+    const done = v => { closeDlg(); res(v); };
+    $('#dlg').addEventListener('close', () => res(!!PIN), { once:true });
+    const out = $('#pinOut'); if (out) out.onclick = () => { PIN=''; localStorage.removeItem(PINK); setSync(); done(false); };
+    $('#pinOk').onclick = async () => {
+      const v = $('#pinIn').value.trim(); if (!v) return;
+      try { const ok = await rpc('camp_pin_ok', { p_batch:BATCH, p_pin:v }); if (!ok) { toast('PIN 不對'); return; }
+        PIN = v; localStorage.setItem(PINK, v); toast('已開啟同步'); done(true); flush(); pull(); }
+      catch(_) { toast('連不上網路，請稍後再試'); }
+    };
+  });
+}
+
+/* ======================================================
+   路由
+   ====================================================== */
+const VIEWS = { home:[vHome,bindHome], form:[vForm,bindForm], post:[vPost,bindPost], roll:[vRoll,bindRoll], pickup:[vPickup,bindPickup], flow:[vFlow], care:[vCare,bindCare], lunch:[vLunch,bindLunch], seats:[vSeats,bindSeats], quest:[vQuest,bindQuest], list:[vList,bindList], sos:[vSos], money:[vMoney,bindMoney] };
+const TAB = { home:'home', post:'post', roll:'roll', pickup:'pickup', flow:'flow' };
+function render(){
+  header();
+  const [v, b] = VIEWS[route] || VIEWS.home;
+  const y = window.scrollY;
+  $('#view').innerHTML = (TAB[route] ? '' : `<a href="#home" class="s13 b" style="display:inline-flex;align-items:center;gap:4px;min-height:36px">‹ 回總覽</a>`) + v();
+  bindDays(); if (b) b();
+  document.querySelectorAll('[data-kid]').forEach(x => x.onclick = () => kidSheet(+x.dataset.kid));
+  document.querySelectorAll('nav.tabs a').forEach(a => a.classList.toggle('on', a.dataset.t === (TAB[route] || '')));
+  window.scrollTo(0, y);
+}
+function go(){ closeDlg(); const h = location.hash.slice(1) || 'home'; const nr = VIEWS[h] ? h : 'home'; const changed = nr !== route; route = nr; render(); if (changed) window.scrollTo(0,0); if (route==='post' || route==='home') loadFeed(); }
+window.addEventListener('hashchange', go);
+go(); pull(); flush(); connect(); loadFeed();
+</script>
+</body>
+</html>
